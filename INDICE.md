@@ -24,7 +24,7 @@
 - [Art. 18. · Rivalsa](art-018.md)
 - [Art. 19. · (Detrazione)](art-019.md)
 - [Art. 19-bis. · (Percentuale di detrazione).](art-019-bis.md)
-- [Art. 19-bis.1. · (Esclusione o riduzione della detrazione per alcuni beni e servizi).](art-019-bis.1.md)
+- [Art. 19-bis.1. · Esclusione o riduzione della detrazione per alcuni beni e servizi).](art-019-bis.1.md)
 - [Art. 19-bis.2. · (Rettifica della detrazione).](art-019-bis.2.md)
 - [Art. 19-ter. · Detrazione per gli enti non commerciali.](art-019-ter.md)
 - [Art. 20. · Volume d'affari](art-020.md)

@@ -1,4 +1,4 @@
-## Art. 19-bis.1. · (Esclusione o riduzione della detrazione per alcuni beni e servizi).
+## Art. 19-bis.1. · Esclusione o riduzione della detrazione per alcuni beni e servizi).
 
 1. In deroga alle disposizioni di cui all'articolo 19:
 
@@ -18,4 +18,4 @@ g) l'imposta relativa all'acquisto, all'importazione, alle prestazioni di serviz
 
 h) non e' ammessa in detrazione l'imposta relativa alle spese di rappresentanza, come definite ai fini delle imposte sul reddito;
 
-i) non e' ammessa in detrazione l'imposta relativa all'acquisto di fabbricati, o di porzione di fabbricato, a destinazione abitativa ne' quella relativa alla locazione o alla manutenzione, recupero o gestione degli stessi, salvo che per le imprese che hanno per oggetto esclusivo o principale dell'attivita' esercitata la costruzione o la rivendita dei predetti fabbricati o delle predette porzioni.
+i) non e' ammessa in detrazione l'imposta relativa all'acquisto di fabbricati, o di porzione di fabbricato, a destinazione abitativa ne' quella relativa alla locazione o alla manutenzione, recupero o gestione degli stessi, salvo che per le imprese che hanno per oggetto esclusivo o principale dell'attivita' esercitata la costruzione o la rivendita dei predetti fabbricati o delle predette porzioni. La disposizione non si applica per i soggetti che esercitano attivita' che danno luogo ad operazioni esenti di cui al numero 8) dell'articolo 10 che comportano la riduzione della percentuale di detrazione a norma dell'articolo 19, comma 5, e dell'articolo 19-bis.
