@@ -40,7 +40,7 @@
 - [art. 32](art-032.md)
 - [Art. 33.](art-033.md)
 - [Art. 34. · (Regime speciale per i produttori agricoli).](art-034.md)
-- [Art. 35. · Inizio, variazione e cessazione di attivita'](art-035.md)
+- [Art. 35. · (Disposizione regolamentare concernente le dichiarazioni di inizio, variazione e cessazione attivita).](art-035.md)
 - [Art. 35-bis. · Eredi del contribuente.](art-035-bis.md)
 - [Art. 36. · Esercizio di piu' attivita'](art-036.md)
 - [Art. 36-bis. · Dispensa da adempimenti per le operazioni esenti.](art-036-bis.md)
