@@ -300,7 +300,7 @@ PARTE III
 
 SERVIZI
 
-1) spettacoli sportivi di cui alla legge 5 dicembre 1975, n. 656, e teatrali elencati al n. 4 della tariffa annessa al decreto del Presidente della Repubblica 26 ottobre 1972, n. 640, ivi compresi gli spettacoli di burattini e marionette ovunque tenuti e le attivita' circensi e dello spettacolo viaggiante;
+1) spettacoli cinematografici, spettacoli sportivi di cui alla legge 5 dicembre 1975, n. 656, e teatrali elencati al n. 4 della tariffa annessa al decreto del Presidente della Repubblica 26 ottobre 1972, n. 640, ivi compresi gli spettacoli di burattini e marionette ovunque tenuti e le attivita' circensi e dello spettacolo viaggiante;
 
 2) servizi delle radiodiffusioni circolari;
 
