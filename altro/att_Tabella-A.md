@@ -144,9 +144,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 8) frutta commestibili, fresche o secche o temporaneamente conservate; frutta, anche cotte, congelate o surgelate senza aggiunta di zuccheri (v.d. da 08.01 a 08.03 - ex 08.04 - da 08.05 a 08.12);
 
-9) frumento, compreso quello segalato, segala; granturco; riso; risone; orzo, avena, grano saraceno, miglio, scagliola, sorgo ed altri cereali minori destinati ad uso zootecnico (v.d. 10.01 - 10.02 - ex 10.03 - ex 10.04 10.05 - ex 10.06 - ex 10.07 , ex 21.07.02) ;
-
-10) farine e semole di frumento, granturco e segala; farine di orzo; farine di avena, farine di riso e di altri cereali minori destinate ad uso zootecnico (v.d. ex 11.01 - ex 11.02);
+9) frumento, compreso quello segalato, segala; granturco; riso; risone; orzo, avena, grano saraceno, miglio, scagliola, sorgo ed altri cereali minori destinati ad uso zootecnico (v.d. 10.01 - 10.02 - ex 10.03 - ex 10.04 10.05 - ex 10.06 - ex 10.07, ex 21.07.02);(77) 10) farine e semole di frumento, granturco e segala; farine di orzo; farine di avena, farine di riso e di altri cereali minori destinate ad uso zootecnico (v.d. ex 11.01 - ex 11.02);
 
 11) frumento, granturco e segala, spezzati; riso, orzo, avena ed altri cereali minori, spezzati, destinati ad uso zootecnico (v.d. ex 10.06 - ex 11.02);
 
@@ -190,7 +188,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 30) apparecchi di ortopedia (comprese le cinture medico-chirurgiche); oggetti ed apparecchi per fratture (docce, stecche e simili); oggetti ed apparecchi di protesi dentaria, oculistica ed altre; apparecchi per facilitare l'audizione ai sordi ed altri apparecchi da tenere in mano, da portare sulla persona o da inserire nell'organismo, per compensare una deficienza o una infermita' (v.d. 90.19);
 
-31) poltrone e veicoli simili per invalidi anche con motore o altro meccanismo di propulsione (v.d. 87.11), intendendosi compresi i servoscala e altri mezzi simili atti al superamento di barriere architettoniche per soggetti con ridotte o impedite capacita' motorie nonche' le prestazioni rese da officine per adattare i veicoli dei titolari di patenti speciali e relativi accessori e strumenti montati sul veicolo; veicoli di cilindrata fino a 2000 centimetri cubici, se con motore a benzina, e a 2500 centimetri cubici, se con motore diesel, adattati ad invalidi, titolari di patente F per ridotte o impedite capacita' motorie;
+31) poltrone e veicoli simili per invalidi anche con motore o altro meccanismo di propulsione (v.d. 87.11), intendendosi compresi i servoscala e altri mezzi simili atti al superamento di barriere architettoniche per soggetti con ridotte o impedite capacita' motorie nonche' le prestazioni rese da officine per adattare i veicoli, anche non nuovi di fabbrica, di proprieta' di titolari di patenti speciali, relativi accessori e strumenti montati sul veicolo medesimo; veicoli di cilindrata fino a 2000 centimetri cubici, se con motore a benzina, e a 2500 centimetri cubici, se con motore diesel, adattati ad invalidi, titolari di patente F per ridotte o impedite capacita' motorie;
 
 32) gas per uso terapeutico; reni artificiali;
 
@@ -512,7 +510,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 127-duodecies) NUMERO SOPPRESSO DAL D.L. 22 MAGGIO 1993, N. 155, CONVERTITO CON MODIFICAZIONI DALLA L. 19 LUGLIO 1993, N. 243;
 
-127-terdecies) beni, escluse le materie prime e semilavorate, forniti per la realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo;(69) 127-quaterdicies) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione di case di abitazione di cui al numero 127-undecies) e alla realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo;
+127-terdecies) beni, escluse le materie prime e semilavorate, forniti per la realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo; (69) 127-quaterdicies) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione di case di abitazione di cui al numero 127-undecies) e alla realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo;
 
 127-quinquiesdecies) fabbricati o porzioni di fabbricati sui quali sono stati eseguiti interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo, ceduti dalle imprese che hanno effettuato gli interventi;
 
