@@ -52,7 +52,6 @@
 - [Art. 40. · Ufficio competente](art-040.md)
 - [TITOLO TERZO · SANZIONI](altro/chp_III.md)
 - [Art. 41. · Violazioni dell'obbligo di fatturazione](art-041.md)
-- [Art. 42. · Violazioni dell'obbligo di registrazione](art-042.md)
 - [Art. 43. · Violazioni dell'obbligo di dichiarazione](art-043.md)
 - [Art. 44. · Violazioni dell'obbligo di versamento](art-044.md)
 - [art. 45](art-045.md)
