@@ -228,7 +228,7 @@ PARTE III
 
 BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
-1) Cavalli, asini muli e bardotti, vivi (v.d. 01.01);
+1) ..., asini muli e bardotti, vivi (v.d. 01.01);
 
 2) animali vivi della specie ovina e caprina (v.d. 01.04);
 
@@ -490,7 +490,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 127-bis) somministrazione di gas metano usato come combustibile per usi domestici di cottura cibi e per produzione di acqua calda di cui alla tariffa T 1, prevista dal provvedimento del Comitato interministeriale dei prezzi (CIP) n. 37 del 26 giugno 1986; somministrazione, tramite reti di distribuzione, di gas di petrolio liquefatti per usi domestici di cottura cibi e per produzione di acqua calda; gas di petroli liquefatti contenuti o destinati ad essere immessi in bombole da 10 a 20 kg in qualsiasi fase della commercializzazione;
 
-127-ter) locazioni di immobili di civile abitazione effettuate dalle imprese che li hanno costruiti per la vendita ...;
+127-ter) locazioni di immobili di civile abitazione effettuate dalle imprese che li hanno costruiti per la vendita;
 
 127-quater) prestazioni di allacciamento alle reti di teleriscaldamento realizzate in conformita' alla vigente normativa in materia di risparmio energetico;
 
