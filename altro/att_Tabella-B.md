@@ -1,81 +1,19 @@
 ## TABELLA B
 
-Prodotti soggetti all'aliquota del 18 per cento
+Prodotti soggetti all'aliquota del 38 per cento:
 
-1) Pietre preziose, escluse quelle destinate ad uso industriale e relativi lavori;
+a) lavori in platino, esclusi quelli per uso industriale, sanitario e di laboratorio; prodotti con parti o guarnizioni di platino, costituenti elemento prevalente del prezzo;
 
-2) perle naturali e coltivate e relativi lavori;
+b) pelli da pellicceria, conciate o preparate, anche confezionate in tavole, sacchi, mappette, croci o altri simili manufatti, di zibellino, ermellino, chincilla', ocelot, leopardo, giaguaro, ghepardo, tigre, pantera, zebra, lince, visone, pekan, breitschwanz, martora, lontra sealskin, lontra di fiume, volpe argentata, volpe bianca, ghiottone, scimmia, scoiattolo, orso bianco, donnola, e relative confezioni;
 
-3) lavori in platino, esclusi quelli per uso industriale, sanitario e di laboratorio; prodotti con parti e guarnizioni di platino, costituenti elemento prevalente del prezzo;
+c) vini spumanti a denominazione di origine la cui regolamentazione obbliga alla preparazione mediante fermentazione naturale in bottiglia;
 
-4) oggetti di porcellana artistica dipinti intieramente a mano;
+d) autovetture e autoveicoli di cui all'articolo 26, lettere a) e c), del decreto del Presidente della Repubblica 15 giugno 1959, n. 393, con motore di cilindrata superiore a 2000 centimetri cubici, esclusi quelli adibiti ad uso pubblico e quelli con motore diesel fino a 2500 centimetri cubici diversi da quelli indicati alla successiva lettera e);
 
-5) pelli da pellicceria, conciate o preparate, anche confezionate in tavole, sacchi, mappette, croci o altri simili manufatti, di zibellino, ermellino, chincilla', ocelot, leopardo, giaguaro, ghepardo,tigre, pantera, zebra, lince, Visone,Pekan,Breitschwanz, Martora, Lontra sealskin, Lontra di fiume, Volpe argentata, Volpe bianca, Ghiottone, Scimmia, Scoiattolo, Orso bianco, Donnola, e le relative confezioni;
+e) autoveicoli per il trasporto promiscuo di persone e di cose carrozzati a pianale o a cassone con cabina profonda o a furgone anche fenestrato con motore di cilindrata superiore a 2000 centimetri cubici o con motore diesel superiore a 2500 centimetri cubici;
 
-6) NUMERO SOPPRESSO DALLA L. 22 DICEMBRE 1980, N. 889;
+f) motocicli per uso privato con motore di cilindrata superiore a 350 centimetri cubici;
 
-7) carte da giuoco, nonche' servizi, articoli ed accessori per il giuoco;
+g) navi e imbarcazioni da diporto di stazza lorda superiore a diciotto tonnellate;
 
-8) oggetti per giuochi di societa' compresi i giuochi meccanici anche a motore per pubblici esercizi, i biliardi a forma di mobile ed i tavoli speciali da giuoco;
-
-9) pelli di coccodrillo, serpente, lucertola ed altri rettili e prodotti confezionati, in tutto o in parte prevalente, con tali pelli;
-
-10) filati e tessuti di vicuna, cammello, cachemir; prodotti
-
-tessili e per l'abbigliamento confezionati in tutto o in parte
-
-prevalente con tali filati o tessuti;
-
-11) tessuti e confezioni per l'arredamento detti kelim o kilim, schumacks o soumak, karamanie e simili;
-
-12) NUMERO SOPPRESSO DALLA L. 22 DICEMBRE 1980, N. 889;
-
-13) tappeti e guide fabbricati a mano originali dell'Oriente, Estremo Oriente e del Nord Africa;
-
-14) profumi ed estratti;
-
-15) aeromobili con potenza installata inferiore a 600 HP;
-
-16-a) autovetture ed autoveicoli di cui all'art. 26, lettere a)
-
-e c) del decreto del Presidente della Repubblica 15 giugno 1959, n. 393, con motore di cilindrata superiore a 2000 cc, esclusi quelli adibiti ad uso pubblico e quelli con motore diesel fino a 2500 cc diversi da quelli indicati nella successiva lettera b); motocicli per uso privato con motore di cilindrata superiore a 350 cc;
-
-b) autoveicoli per il trasporto promiscuo di persone e di cose
-
-carrozzati a pianale o a cassone con cabina profonda o a furgone anche fenestrato con motore di cilindrata superiore a 2000 cc o con motore diesel superiore a 2500 cc;
-
-17) tabacchi lavorati;
-
-18) storione e salmone affumicati; caviale e succedanei del caviale; tartufi;
-
-19) prodotti a base di zuccheri non contenenti cacao, in confezioni di pregio;
-
-20) cioccolata ed altre preparazioni alimentari contenenti cacao, in confezioni di pregio;
-
-21) vini spumanti a denominazione di origine la cui
-
-regolamentazione obbliga alla preparazione mediante fermentazione naturale in bottiglia.
-
-22) NUMERO SOPPRESSO DALLA L. 22 DICEMBRE 1980, N. 889;
-
-23NUMERO SOPPRESSO DALLA L. 22 DICEMBRE 1980, N. 889;
-
-24) NUMERO SOPPRESSO DALLA L. 22 DICEMBRE 1980, N. 889;
-
-25) NUMERO SOPPRESSO DAL D.L. 31 OTTOBRE 1980, N.693, CONVERTITO
-
-CON MODIFICAZIONI DALLA l. 22 DICEMBRE 1980, N. 891.
-
-26) NUMERO SOPPRESSO DAL D.L. 31 OTTOBRE 1980, N.693, CONVERTITO
-
-CON MODIFICAZIONI DALLA l. 22 DICEMBRE 1980, N. 891.
-
-27) gin; acqueviti a denominazione di origine o di provenienza,
-
-regolamentate e tutelate con norme specifiche sul territorio di produzione.
-
-(1) Si considerano confezioni di pregio quelle realizzate con impiego di prodotti compresi nella presente tabella.
-
-Visto, il Presidente del Consiglio dei Ministri
-
-ANDREOTTI
+h) tappeti e guide fabbricati a mano originari dall'Oriente, dall'Estremo Oriente e dal Nord Africa.
