@@ -12,7 +12,7 @@ Prodotti soggetti all'aliquota del 18 per cento
 
 5) pelli da pellicceria, conciate o preparate, anche confezionate in tavole, sacchi, mappette, croci o altri simili manufatti, di zibellino, ermellino, chincilla', ocelot, leopardo, giaguaro, ghepardo,tigre, pantera, zebra, lince, Visone,Pekan,Breitschwanz, Martora, Lontra sealskin, Lontra di fiume, Volpe argentata, Volpe bianca, Ghiottone, Scimmia, Scoiattolo, Orso bianco, Donnola, e le relative confezioni;
 
-6) quadri, pitture e disegni eseguiti intieramente a mano di artisti od autori non viventi; incisioni, stampe e litografie originali; opere originali dell'arte statuaria e dell'arte scultorea, di qualsiasi materia, di artisti od autori non viventi; ...;
+6) quadri, pitture e disegni eseguiti intieramente a mano di artisti od autori non viventi; incisioni, stampe e litografie originali; opere originali dell'arte statuaria e dell'arte scultorea, di qualsiasi materia, di artisti od autori non viventi;
 
 collezioni di monete e monete per
 
@@ -84,13 +84,11 @@ registrazioni analoghe; cilindri, cere, film, fili,
 
 ecc., preparati per la registrazione o registrati; matrici e forme galvaniche per la fabbricazione dei dischi (v.d. ex 92.12).
 
-27) gin e acqueviti, escluse quelle di vino, di vinacce e di
+27) gin; acqueviti a denominazione di origine o di provenienza,
 
-frutta.
+regolamentate e tutelate con norme specifiche sul territorio di produzione.
 
-(1) Si considerano confezioni di pregio quelle realizzate con
-
-impiego di prodotti compresi nella presente tabella.
+(1) Si considerano confezioni di pregio quelle realizzate con impiego di prodotti compresi nella presente tabella.
 
 Visto, il Presidente del Consiglio dei Ministri
 
