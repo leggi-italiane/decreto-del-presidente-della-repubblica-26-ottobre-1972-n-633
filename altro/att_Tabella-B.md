@@ -72,26 +72,20 @@ o senza riproduzione del suono) (v.d. 90.08).
 
 d'ingrandimento o di riduzione (v.d. 90.09).
 
-25) fonografi, apparecchi per dettare ed altri apparecchi di
+25) NUMERO SOPPRESSO DAL D.L. 31 OTTOBRE 1980, N.693, CONVERTITO CON MODIFICAZIONI DALLA L. 22 DICEMBRE 1980, N. 891 .
 
-registrazione e di riproduzione del suono, compresi i giradischi, girafilm e girafili, con o senza lettore di suono; apparecchi di registrazione e di riproduzione delle immagini e del suono in televisione, mediante processo magnetico (v.d. 92.11); altre parti, pezzi staccati ed accessori degli stessi apparecchi (v.d. 92.13)
+26NUMERO SOPPRESSO DAL D.L. 31 OTTOBRE 1980, N.693, CONVERTITO
 
-apparecchi riceventi, anche combinati con un apparecchio di
-
-registrazione o di riproduzione del suono per la radio diffusione; combinati per giradischi e/o per giranastri (v.d. ex15/A.III-b-3.
-
-26) supporti di suono per apparecchi della voce n. 92.11 o per
-
-registrazioni analoghe; cilindri, cere, film, fili,
-
-ecc., preparati per la registrazione o registrati; matrici e forme galvaniche per la fabbricazione dei dischi (v.d. ex 92.12).
+CON MODIFICAZIONI DALLA L. 22 DICEMBRE 1980, N. 891 .
 
 27) gin; acqueviti a denominazione di origine o di provenienza,
 
 regolamentate e tutelate con norme specifiche sul territorio di produzione.
 
+(1) Si considerano confezioni di pregio quelle realizzate con
+
+impiego di prodotti compresi nella presente tabella.
+
 Visto, il Presidente del Consiglio dei Ministri
 
 ANDREOTTI
-
-(1) Si considerano confezioni di pregio quelle realizzate con impiego di prodotti compresi nella presente tabella.
