@@ -126,7 +126,7 @@ d. ex 02.02 - ex 02.03 - ex 02.04 - ex 02.06);
 
 PARTE II
 
-BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%
+BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 1) Pesci freschi (vivi o morti), refrigerati, congelati o surgelati, semplicemente salati o in salamoia, secchi o affumicati (v.d. 03.01 - 03.02);
 
