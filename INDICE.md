@@ -62,7 +62,7 @@
 - [Art. 47. · Altre violazioni](art-047.md)
 - [Art. 48. · Circostanze attenuanti ed esimenti](art-048.md)
 - [Art. 49. · Determinazione delle pene pecuniarie](art-049.md)
-- [Art. 50.](art-050.md)
+- [Art. 50. · Sanzioni penali](art-050.md)
 - [TITOLO QUARTO · ACCERTAMENTO E RISCOSSIONE](altro/chp_IV.md)
 - [Art. 51. · Attribuzioni e poteri degli uffici dell'imposta sul valore aggiunto](art-051.md)
 - [Art. 51-bis.](art-051-bis.md)
