@@ -9,3 +9,5 @@ La rettifica non si applica all'imposta relativa all'acquisto di beni ammortizza
 In caso di cessione del bene durante il quadriennio, la rettifica e' operata in unica soluzione, in base alla variazione intervenuta nella percentuale di detrazione, tenendo conto anche dei residui anni del quadriennio.
 
 Agli effetti del presente articolo non sono considerati ammortizzabili i beni per i quali il coefficiente d'ammortamento stabilito ai sensi del decreto del Presidente della Repubblica 29 settembre 1973, n. 597, non e' inferiore al venticinque per cento.
+
+Agli effetti del presente decreto sono considerati ammortizzabili i fabbricati e le porzioni di fabbricati, destinati ad uso di civile abitazione, costruiti da imprese per la vendita, locazione o affitto.

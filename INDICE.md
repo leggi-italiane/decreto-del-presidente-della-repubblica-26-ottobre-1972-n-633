@@ -37,7 +37,7 @@
 - [Art. 28. · Dichiarazione annuale](art-028.md)
 - [Art. 29. · Elenchi dei clienti e dei fornitori.](art-029.md)
 - [Art. 30. · Versamento di conguaglio e rimborso dell'eccedenza](art-030.md)
-- [Art. 31. · (Applicazione dell'imposta per determinate categorie di contribuenti).](art-031.md)
+- [Art. 31.](art-031.md)
 - [Art. 32. · Semplificazioni per i contribuenti minori relative alla fatturazione e alla registrazione](art-032.md)
 - [Art. 33. · (Semplificazioni per i contribuenti minori relative alle liquidazioni e ai versamenti).](art-033.md)
 - [Art. 34. · Regime speciale per l'agricoltura e per la pesca](art-034.md)
