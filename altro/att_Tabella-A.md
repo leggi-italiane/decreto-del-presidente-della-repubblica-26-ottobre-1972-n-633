@@ -162,7 +162,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 17) crusche, stacciature ed altri residui della vagliatura, della molitura o di altre lavorazioni dei cereali e dei legumi (v.d. 23.02);
 
-18) giornali e notiziari quotidiani, dispacci delle agenzie di stampa, libri, periodici, ad esclusione dei giornali e periodici pornografici e dei cataloghi diversi da quelli di informazione libraria, edizioni musicali a stampa e carte geografiche, compresi i globi stampati; carta occorrente per la stampa degli stessi e degli atti e pubblicazioni della Camera dei deputati e del Senato della Repubblica; materiale tipografico e simile attinente alle campagne elettorali se commissionato dai candidati o dalle liste degli stessi o dai partiti o dai movimenti di opinione politica;
+18) giornali e notiziari quotidiani, dispacci delle agenzie di stampa, libri, periodici, anche in scrittura braille e su supporti audio-magnetici per non vedenti e ipovedenti, ad esclusione dei giornali e periodici pornografici e dei cataloghi diversi da quelli di informazione libraria, edizioni musicali a stampa e carte geografiche, compresi i globi stampati; carta occorrente per la stampa degli stessi e degli atti e pubblicazioni della Camera dei deputati e del Senato della Repubblica; materiale tipografico e simile attinente alle campagne elettorali se commissionato dai candidati o dalle liste degli stessi o dai partiti o dai movimenti di opinione politica;
 
 19) fertilizzanti di cui alla legge 19 ottobre 1984, n. 748; organismi considerati utili per la lotta biologica in agricoltura;
 
@@ -198,7 +198,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 34) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
-35) prestazioni relative alla composizione, legatoria e stampa dei giornali e notiziari quotidiani, libri, periodici, ad esclusione dei giornali e periodici pornografici e dei cataloghi diversi da quelli di informazione libraria, edizioni musicali a stampa, carte geografiche, atti e pubblicazioni della Camera dei deputati e del Senato della Repubblica;
+35) prestazioni relative alla composizione, montaggio, duplicazione, legatoria e stampa , anche in scrittura braille e su supporti audio-magnetici per non vedenti e ipovedenti, dei giornali e notiziari quotidiani, libri, periodici, ad esclusione dei giornali e periodici pornografici e dei cataloghi diversi da quelli di informazione libraria, edizioni musicali a stampa, carte geografiche, atti e pubblicazioni della Camera dei deputati e del Senato della Repubblica;
 
 36) canoni di abbonamento alle radiodiffusioni circolari con esclusione di quelle trasmesse in forma codificata (\*\*); prestazioni di servizi delle radiodiffusioni con esclusione di quelle trasmesse in forma codificata aventi carattere prevalentemente politico, sindacale, culturale, religioso, sportivo, didattico o ricreativo effettuate ai sensi dell'art. 19, lettere b) e c), della legge 14 aprile 1975, n. 103;
 
@@ -476,7 +476,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 120) prestazioni rese ai clienti alloggiati nelle strutture ricettive di cui all'articolo 6 della legge 17 maggio 1983, n. 217, e successive modificazioni nonche' prestazioni di maggiore comfort alberghiere rese a persone ricoverate in istituti sanitari;
 
-121) somministrazioni di alimenti e bevande, ...; prestazioni di servizi dipendenti da contratti di appalto aventi ad oggetto forniture o somministrazioni di alimenti e bevande;
+121) somministrazioni di alimenti e bevande; prestazioni di servizi dipendenti da contratti di appalto aventi ad oggetto forniture o somministrazioni di alimenti e bevande;
 
 122) prestazioni di servizi relativi alla fornitura e distribuzione di calore-energia per uso domestico;
 
@@ -516,7 +516,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 127-duodecies) prestazioni di servizi aventi ad oggetto la realizzazione di interventi di manutenzione straordinaria di cui all'articolo 31, primo comma, lettera b), della legge 5 agosto 1978, n. 457, agli edifici di edilizia residenziale pubblica;
 
-127-terdecies) beni, escluse le materie prime e semilavorate, forniti per la realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo; (69) 127-quaterdicies) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione di case di abitazione di cui al numero 127-undecies) e alla realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo;
+127-terdecies) beni, escluse le materie prime e semilavorate, forniti per la realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo;(69) 127-quaterdicies) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione di case di abitazione di cui al numero 127-undecies) e alla realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo;
 
 127-quinquiesdecies) fabbricati o porzioni di fabbricati sui quali sono stati eseguiti interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo, ceduti dalle imprese che hanno effettuato gli interventi;
 
