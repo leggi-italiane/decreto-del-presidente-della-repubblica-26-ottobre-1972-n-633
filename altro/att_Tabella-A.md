@@ -210,6 +210,8 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 41) gas metano usato come combustibile per usi domestici di cottura dei cibi e per produzione di acqua calda di cui alla tariffa T1, prevista dal provvedimento del Comitato interministeriale prezzi (CIP) n. 37 del 26 giugno 1986; gas di petrolio liquefatti contenuti in bombole da 10 e 15 kg.
 
+41- bis) prestazioni di carattere socio-sanitario ed educativo rese da cooperative sociali.
+
 \-------
 
 (\*) L'aliquota agevolata e' applicabile fino al 31 dicembre 1985. (\*) L'aliquota agevolata e' applicabile fino al 31 dicembre 1985. (\*\*) L'imposta con l'aliquota ridotta si applica esclusivamente per i canoni di abbonamento alle radiodiffusioni circolari e sulla base imponibile costituita dalla quota spettante, ai sensi delle vigenti disposizioni, all'ente concessionario del servizio; si applicano le disposizioni di cui agli articoli 22 e 24.
@@ -336,7 +338,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9%
 
 57) NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202;
 
-58) preparazioni e conserve di pesci, escluso il caviale e i suoi succedanei; crostacei e molluschi (compresi i testascei), esclusi astici, aragoste ed ostriche, preparati o conservati (v.d. ex 16.04-ex 16.05) ;
+58) preparazioni e conserve di pesci, escluso il caviale e i suoi succedanei; crostacei e molluschi (compresi i testascei), esclusi astici, aragoste ed ostriche, preparati o conservati (v.d. ex 16.04-ex 16.05);
 
 59) zuccheri di barbabietola e di canna, allo stato solido, esclusi quelli aromatizzati o colorati (v.d. ex 17.01);
 
@@ -376,7 +378,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9%
 
 77) farina di senape e senape preparate (v.d. 21.03);
 
-78) preparazioni alimentari composte omogenizzate (v.d. ex 21.05) ;
+78) preparazioni alimentari composte omogenizzate (v.d. ex 21.05);
 
 79) lieviti naturali, vivi o morti, lieviti artificiali preparati (v.d. 21.06);
 
@@ -402,7 +404,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9%
 
 90) prodotti di origine vegetale del genere di quelli utilizzati per la nutrizione degli animali, non nominati ne' compresi altrove (v.d. 23.06);
 
-91) foraggi melassati o zuccherati; altre preparazioni del genere di quelle utilizzate nell'alimentazione degli animali, esclusi gli alimenti per cani o gatti condizionati per la vendita al minuto (v.d. ex 23.07) ;
+91) foraggi melassati o zuccherati; altre preparazioni del genere di quelle utilizzate nell'alimentazione degli animali, esclusi gli alimenti per cani o gatti condizionati per la vendita al minuto (v.d. ex 23.07);
 
 92) tabacchi greggi o non lavorati; cascami di tabacco (v.d. 24.01);
 
