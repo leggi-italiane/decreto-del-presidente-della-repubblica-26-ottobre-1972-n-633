@@ -242,7 +242,7 @@ d. 19.08);
 
 60) preparazioni alimentari varie (v. d. 21.07);
 
-61) acqua (v.d. ex 22.01) ;
+61) acqua (v.d. ex 22.01);
 
 62) NUMERO SOPPRESSO DAL D.L. 18 MARZO 1976, N. 46, CONVERTITO CON MODIFICAZIONI DALLA L. 10 MAGGIO 1976, N. 249;
 
@@ -308,7 +308,7 @@ SERVIZI
 
 4) prestazioni rese ai clienti alloggiati nelle aziende alberghiere, escluse quelle classificate di lusso, e nei parchi di campeggio.
 
-NOTA SOPPRESSA DAL D.L. 18 MARZO 1976, N. 46, CONVERTITO CON MODIFICAZIONI DALLA L. 10 MAGGIO 1976, N. 249.
+(1) NOTA SOPPRESSA DAL D.L. 18 MARZO 1976, N. 46, CONVERTITO CON MODIFICAZIONI DALLA L. 10 MAGGIO 1976, N. 249.
 
 (2) L'imposta con l'aliquota ridotta si applica esclusivamente per i canoni di abbonamento alle radiodiffusioni circolari, in luogo dell'imposta generale sull'entrata e sulla medesima base imponibile, a norma degli articoli 22 e 24. I canoni di abbonamento sono riscossi dall'ente concessionario, o per suo conto, ferme restando per quanto concerne le sanzioni e la riscossione coattiva, le disposizioni degli articoli 19 e seguenti del regio decreto-legge 21 febbraio 1938, n. 246, convertito nella legge 4 giugno 1938, n. 880 e successive modificazioni.
 
