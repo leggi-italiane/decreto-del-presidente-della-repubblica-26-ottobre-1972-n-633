@@ -12,11 +12,9 @@ Prodotti soggetti all'aliquota del 18 per cento
 
 5) pelli da pellicceria, conciate o preparate, anche confezionate in tavole, sacchi, mappette, croci o altri simili manufatti, di zibellino, ermellino, chincilla', ocelot, leopardo, giaguaro, ghepardo,tigre, pantera, zebra, lince, Visone,Pekan,Breitschwanz, Martora, Lontra sealskin, Lontra di fiume, Volpe argentata, Volpe bianca, Ghiottone, Scimmia, Scoiattolo, Orso bianco, Donnola, e le relative confezioni;
 
-6) quadri, pitture e disegni eseguiti intieramente a mano di artisti od autori non viventi; incisioni, stampe e litografie originali; opere originali dell'arte statuaria e dell'arte scultorea, di qualsiasi materia, di artisti od autori non viventi;
+6) quadri, pitture e disegni di autori non viventi eseguiti
 
-collezioni di monete e monete per
-
-collezioni non aventi corso legale; collezioni ed esemplari per collezioni di zoologia, botanica, mineralogia, anatomia; oggetti da collezione aventi interesse storico, archeologico, paleontologico, etnografico; oggetti di antichita' aventi piu' di cento anni;
+interamente a mano; incisioni, stampe e litografie originali, opere originali dell'arte statuaria e dell'arte scultorea di qualsiasi materia, di autori non viventi; collezioni di monete e monete per collezioni non aventi corso legale; collezioni ed esemplari per collezioni di zoologia, botanica, mineralogia, anatomia; oggetti da collezione aventi interesse storico, archeologico, paleontologico, etnografico; oggetti di antichita' aventi piu' di cento anni;
 
 7) carte da giuoco, nonche' servizi, articoli ed accessori per il giuoco;
 
@@ -40,9 +38,13 @@ prevalente con tali filati o tessuti;
 
 15) aeromobili con potenza installata inferiore a 600 HP;
 
-16) autovetture ed autoveicoli di cui all'articolo 26,
+16-a) autovetture ed autoveicoli di cui all'art. 26, lettere a)
 
-lettere a) e c) del decreto del Presidente della Repubblica 15 giugno 1959, n. 393, con motore di cilindrata superiore a 2000 cc, esclusi quelli adibiti ad uso pubblico e quelli con motori diesel fino a 2500 cc; motocicli per uso privato con motore di cilindrata superiore a 350 cc;
+e c) del decreto del Presidente della Repubblica 15 giugno 1959, n. 393, con motore di cilindrata superiore a 2000 cc, esclusi quelli adibiti ad uso pubblico e quelli con motore diesel fino a 2500 cc diversi da quelli indicati nella successiva lettera b); motocicli per uso privato con motore di cilindrata superiore a 350 cc;
+
+b) autoveicoli per il trasporto promiscuo di persone e di cose
+
+carrozzati a pianale o a cassone con cabina profonda o a furgone anche fenestrato con motore di cilindrata superiore a 2000 cc o con motore diesel superiore a 2500 cc;
 
 17) tabacchi lavorati;
 
@@ -88,8 +90,8 @@ ecc., preparati per la registrazione o registrati; matrici e forme galvaniche pe
 
 regolamentate e tutelate con norme specifiche sul territorio di produzione.
 
-(1) Si considerano confezioni di pregio quelle realizzate con impiego di prodotti compresi nella presente tabella.
-
 Visto, il Presidente del Consiglio dei Ministri
 
 ANDREOTTI
+
+(1) Si considerano confezioni di pregio quelle realizzate con impiego di prodotti compresi nella presente tabella.

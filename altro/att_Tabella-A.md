@@ -12,7 +12,7 @@ PRODOTTI AGRICOLI E ITTICI
 
 3) volatili da cortile vivi; volatili da cortile morti, commestibili, freschi e refrigerati (v. d. 01.05 - ex 02.02);
 
-4) conigli domestici, piccioni, lepri, pernici, fagiani ed altri animali vivi destinati all'alimentazione umana, api e bachi da seta (v. d. ex 01.06);
+4) conigli domestici, piccioni, lepri, pernici, fagiani rane ed altri animali vivi destinati all'alimentazione umana, api e bachi da seta (v. d. ex 01.06);
 
 5) carni, frattaglie, compresi i fegati, e parti di animali di cui ai numeri 3 e 4, fresche, refrigerate, salate o in salamoia, secche o affumicate (v. d. ex 02.02 - ex 02.03 - ex 02.04 - ex 02.06);
 
@@ -276,7 +276,7 @@ d. 23.03);
 
 76) gas ed energia elettrica per uso domestico;
 
-77) sangue umano e plasma sanguigno;
+77) fabbricati e porzioni di fabbricati di cui all'art. 13 della legge 2 luglio 1949, n. 408, e successive modificazioni e aggiunte, ceduti dalle imprese costruttrici; beni, ad esclusione delle materie prime e semilavorate, forniti per la costruzione anche in economia dei fabbricati stessi;
 
 78) prodotti farmaceutici per la medicina umana o veterinaria, inclusi i vaccini, nonche' prodotti la cui vendita deve essere obbligatoriamente effettuata dalle farmacie;
 
@@ -307,6 +307,12 @@ SERVIZI
 3) servizi telefonici per utenze private, compresi quelli resi attraverso posti telefonici pubblici e telefoni a disposizione del pubblico;
 
 4) prestazioni rese ai clienti alloggiati nelle aziende alberghiere, escluse quelle classificate di lusso, e nei parchi di campeggio.
+
+5) prestazioni di servizi mediante macchine agricole o aeromobili rese a imprese agricole singole o associate;
+
+6) somministrazioni di alimenti e bevande effettuate nelle mense aziendali o mediante distributori automatici collocati in stabilimenti e uffici;
+
+7) prestazioni di servizi effettuati in dipendenza di contratti di appalto relativi alla costruzione dei fabbricati di cui al n. 77) della parte seconda.
 
 (1) NOTA SOPPRESSA DAL D.L. 18 MARZO 1976, N. 46, CONVERTITO CON MODIFICAZIONI DALLA L. 10 MAGGIO 1976, N. 249.
 
