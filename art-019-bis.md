@@ -2,7 +2,7 @@
 
 La detrazione dell'imposta relativa all'acquisto di beni ammortizzabili, compresi quelli indicati all'art. 2425, n. 3), del codice civile, operata ai sensi dell'art. 19, e' soggetta a rettifica, in ciascuno dei quattro anni successivi, in caso di variazione della percentuale di detrazione superiore a dieci punti.
 
-La rettifica si effettua aumentando o diminuendo l'imposta annuale in ragione di un quinto della differenza tra l'ammontare della detrazione operata e quello corrispondente alla percentuale di detrazione dell'anno di competenza.
+La rettifica si effettua aumentando o diminuendo l'imposta annuale in ragione di un quinto della differenza tra l'ammontare della detrazione operata e quello corrispondente alla percentuale di detrazione dell'anno di competenza. Se i beni ammortizzabili sono acquistati mediante contratti di appalto le rettifiche sono operate a decorrere dall'anno della loro entrata in funzione.
 
 La rettifica non si applica all'imposta relativa all'acquisto di beni ammortizzabili di costo unitario non superiore al milione di lire, nei confronti delle imprese che secondo le norme del decreto del Presidente della Repubblica 29 settembre 1973, n. 600, e successive modificazioni, sono ammesse alla tenuta della contabilita' semplificata.
 
@@ -11,3 +11,9 @@ In caso di cessione del bene durante il quadriennio, la rettifica e' operata in 
 Agli effetti del presente articolo non sono considerati ammortizzabili i beni per i quali il coefficiente d'ammortamento stabilito ai sensi del decreto del Presidente della Repubblica 29 settembre 1973, n. 597, non e' inferiore al venticinque per cento.
 
 COMMA ABROGATO DAL D.L. 2 MARZO 1989, N. 69, CONVERTITO CON MODIFICAZIONI DALLA L. 27 APRILE 1989, N. 154.
+
+Se i beni ammortizzabili sono acquisiti in dipendenza di atti di fusione, di scissione, di cessione di aziende, compresi i complessi aziendali relativi ai singoli rami dell'impresa, ovvero di conferimento, le disposizioni di cui ai precedenti commi si applicano con riferimento alla data in cui i beni sono stati acquistati dalla societa' incorporata o dalle societa' partecipanti alla fusione, dalla societa' scissa o dal soggetto cedente o conferente. I soggetti cedenti o conferenti sono obbligati a fornire ai cessionari o conferitari i dati rilevanti ai fini delle rettifiche.
+
+AGGIORNAMENTO (20)
+
+Il D.P.R. 29 gennaio 1979, n. 24 ha disposto (con l'art. 3) che le modifiche al presente articolo hanno effetto dal 1 aprile 1979.

@@ -176,11 +176,13 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 23) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
-24) beni, escluse le materie prime e semilavorate, forniti per la costruzione, anche in economia, dei fabbricati di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni ed integrazioni, e delle costruzioni rurali di cui al numero 21-bis), e per la realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo e, fino al 1996, quelli relativi agli interventi per il recupero del patrimonio pubblico e privato danneggiato dai movimenti sismici del 29 aprile, 7 e 11 maggio 1984;
+24) beni, escluse le materie prime e semilavorate, forniti per la costruzione, anche in economia, dei fabbricati di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni, delle costruzioni rurali di cui al numero 21-bis) e, fino al 31 dicembre 1996, quelli forniti per la realizzazione degli interventi di recupero del patrimonio pubblico e privato danneggiato dai movimenti sismici del 29 aprile, del 7 e dell'11 maggio 1984
+
+;
 
 25) NUMERO SOPPRESSO DAL D.L. 30 DICEMBRE 1993, N. 557, CONVERTITO CON MODIFICAZIONI DALLA L. 26 FEBBRAIO 1994, N. 133;
 
-26) assegnazioni, anche in godimento, di case di abitazione di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni e integrazioni, fatte a soci da cooperative edilizie e loro consorzi;
+26) assegnazioni, anche in godimento, di case di abitazione di cui al numero 21), fatte a soci da cooperative edilizie e loro consorzi;
 
 27) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
@@ -206,7 +208,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 38) somministrazioni di alimenti e bevande effettuate mediante distributori automatici collocati in stabilimenti, ospedali, case di cura, uffici, scuole, caserme e altri edifici destinati a collettivita';
 
-39) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione dei fabbricati di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni ed integrazioni, nonche' delle costruzioni rurali di cui al numero 21-bis) e alla realizzazione degli interventi di recupero di cui al numero 25);
+39) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione dei fabbricati di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni, effettuate nei confronti di soggetti che svolgono l'attivita' di costruzione di immobili per la successiva vendita ,ivi comprese le cooperative edilizie e loro consorzi, anche se a proprieta' indivisa, o di soggetti per i quali ricorrono le condizioni richiamate nel numero 21), nonche' alla realizzazione delle costruzioni rurali di cui al numero 21-bis);
 
 40) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
@@ -458,7 +460,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9%
 
 113) prodotti di origine minerale e chimico-industriale ed additivi per la nutrizione degli animali;
 
-114) specialita' medicinali, prodotti galenici, vaccini ed altri prodotti biologici di cui agli articoli 180 e seguenti del testo unico delle leggi sanitarie approvate con regio decreto 27 luglio 1934, n. 1265 e successive modificazioni; sostanze farmaceutiche e articoli di medicazione di cui le farmacie debbono obbligatoriamente essere dotate, secondo la farmacopea ufficiale;
+114) medicinali pronti per l'uso, umano e veterinario, ad eccezione dei prodotti omeopatici e dei medicinali da banco o di automedicazione di cui all'articolo 3, comma 1, del decreto legislativo 30 dicembre 1992, n. 539; sostanze farmaceutiche e articoli di medicazione di cui le farmacie debbono obbligatoriamente essere dotate, secondo la Farmacopea ufficiale;
 
 115) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
@@ -492,7 +494,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9%
 
 127-quater) prestazioni di allacciamento alle reti di teleriscaldamento realizzate in conformita' alla vigente normativa in materia di risparmio energetico;
 
-127-quinquies) opere di urbanizzazione primaria e secondaria elencate nell'articolo 4 della legge 29 settembre 1964, n. 847, integrato dall'articolo 44 della legge 22 ottobre 1971, n. 865; linee di trasporto metropolitane tramviarie ed altre linee di trasporto ad impianto fisso; impianti di produzione e reti di distribuzione calore-energia e di energia elettrica da fonte solare-fotovoltaica ed eolica; impianti di depurazione destinati ad essere collegati a reti fognarie anche intercomunali e ai relativi collettori di adduzione; edifici di cui all'articolo 1 della legge 19 luglio 1961, n. 659, assimilati ai fabbricati di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni, ceduti da imprese costruttrici;
+127-quinquies) opere di urbanizzazione primaria e secondaria elencate nell'articolo 4 della legge 29 settembre 1964, n. 847, integrato dall'articolo 44 della legge 22 ottobre 1971, n. 865; linee di trasporto metropolitane tramviarie ed altre linee di trasporto ad impianto fisso; impianti di produzione e reti di distribuzione calore-energia e di energia elettrica da fonte solare-fotovoltaica ed eolica; impianti di depurazione destinati ad essere collegati a reti fognarie anche intercomunali e ai relativi collettori di adduzione; edifici di cui all'articolo 1 della legge 19 luglio 1961, n. 659, assimilati ai fabbricati di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni, ...;
 
 127-sexies) beni, escluse materie prime e semilavorate, forniti per la costruzione delle opere, degli impianti e degli edifici di cui al numero 127-quinquies);
 
@@ -504,15 +506,17 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9%
 
 127-decies) francobolli da collezione e collezioni di francobolli;
 
-127-undecies) case di abitazione non di lusso secondo i criteri di cui al decreto del Ministro dei lavori pubblici 2 agosto 1969, pubblicato nella Gazzetta Ufficiale n. 218 del 27 agosto 1969, ancorche' non ultimate, purche' permanga l'originaria destinazione, qualora non ricorrano le condizioni richiamate nel numero 21) della parte seconda della presente tabella; fabbricati o porzioni di fabbricato, diversi dalle predette case di abitazione, di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni ed integrazioni, ancorche' non ultimati, purche' permanga l'originaria destinazione, ceduti da imprese costruttrici;
+127-undecies) case di abitazione non di lusso secondo i criteri di cui al decreto del Ministro dei lavori pubblici 2 agosto 1969, pubblicato nella Gazzetta Ufficiale n. 218 del 27 agosto 1969 anche se assegnate in proprieta' o in godimento a soci da cooperative edilizie e loro consorzi,, ancorche' non ultimate, purche' permanga l'originaria destinazione, qualora non ricorrano le condizioni richiamate nel numero 21) della parte seconda della presente tabella; fabbricati o porzioni di fabbricato, diversi dalle predette case di abitazione, di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni ed integrazioni, ancorche' non ultimati, purche' permanga l'originaria destinazione, ceduti da imprese costruttrici;
 
 127-duodecies) NUMERO SOPPRESSO DAL D.L. 22 MAGGIO 1993, N. 155, CONVERTITO CON MODIFICAZIONI DALLA L. 19 LUGLIO 1993, N. 243;
 
-127-terdecies) beni, escluse le materie prime e semilavorate, forniti per la realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo, relativi alle opere, agli impianti e agli edifici di cui al numero 127-quinquies);
+127-terdecies) beni, escluse le materie prime e semilavorate, forniti per la realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo, ...;
 
-127-quaterdicies) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione di case di abitazione di cui al numero 127-undecies) e alla realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo, relativi alle opere, agli impianti e agli edifici di cui al numero 127-quinquies);
+127-quaterdicies) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione di case di abitazione di cui al numero 127-undecies) e alla realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo, ...;
 
-127-quinquiesdecies) opere, impianti ed edifici di cui al numero 127-quinquies) sui quali siano stati eseguiti interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo, ceduti dalle imprese che hanno effettuato gli interventi.
+127-quinquiesdecies) fabbricati o porzioni di fabbricati sui quali sono stati eseguiti interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo, ceduti dalle imprese che hanno effettuato gli interventi;
+
+127-sexiesdecies) prestazioni di smaltimento, previste dall'articolo 1 del decreto del Presidente della Repubblica 10 settembre 1982, n. 915, di rifiuti urbani e speciali di cui all'articolo 3, commi primo e secondo, dello stesso decreto.
 
 Visto, il Ministro delle finanze
 
