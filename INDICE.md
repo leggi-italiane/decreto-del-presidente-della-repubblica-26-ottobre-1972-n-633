@@ -116,5 +116,5 @@
 - [Art. 93. · Norme transitorie in materia di imposte di consumo](art-093.md)
 - [Art. 94. · Entrata in vigore](art-094.md)
 - [firme](altro/conclusions.md)
-- [TABELLA A](altro/att_Tabella-A.md)
+- [TABELLA A (\*)](altro/att_Tabella-A.md)
 - [TABELLA B](altro/att_Tabella-B.md)
