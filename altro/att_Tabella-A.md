@@ -118,6 +118,8 @@ d. ex 14.01 - ex 14.03);
 
 55) sisal greggia (v.d. ex 57.04).
 
+56) olio essenziale non deterpenato di mentha piperita.
+
 PARTE II
 
 ALTRI PRODOTTI
@@ -194,11 +196,11 @@ ALTRI PRODOTTI
 
 37) melassi destinati all'alimentazione umana od animale (v. d. ex 17.03);
 
-38) NUMERO SOPPRESSO DAL D.L. 18 MARZO 1976, N. 46, CONVERTITO CON MODIFICAZIONI DALLA L. 10 MAGGIO 1976, N. 249;
+38) prodotti a base di zucchero non contenenti cacao (caramelle, boli di gomma, pastigliaggi, torrone e simili) in confezioni non di pregio, quali carta, cartone, plastica, banda stagnata, alluminio o vetro comune (v.d. 17.04) ;
 
-39) NUMERO SOPPRESSO DAL D.L. 18 MARZO 1976, N. 46, CONVERTITO CON MODIFICAZIONI DALLA L. 10 MAGGIO 1976, N. 249;
+39) cacao in polvere non zuccherato (v.d. 18.05);
 
-40) preparazioni alimentari contenenti cacao in confezioni di carta, cartone, plastica, banda stagnata, alluminio o vetro (ex v.d. 18.06);
+40) cioccolato ed altre preparazioni alimentari contenenti cacao in confezioni non di pregio quali carta, cartone, plastica, banda stagnata, alluminio o vetro comune (v.d. 18.06);
 
 41) estratti di malto (v. d. 19.01);
 
@@ -280,7 +282,7 @@ d. 23.03);
 
 78) prodotti farmaceutici per la medicina umana o veterinaria, inclusi i vaccini, nonche' prodotti la cui vendita deve essere obbligatoriamente effettuata dalle farmacie;
 
-79) libri, compresi quelli di antiquariato; edizioni musicali a stampa, carte geografiche; materiali audiovisivi per uso didattico; periodici aventi carattere prevalentemente politico o sindacale o culturale o religioso o sportivo;
+79) libri, compresi quelli di antiquariato; edizioni musicali a stampa, carte geografiche; materiali audiovisivi e strumenti musicali per uso didattico; periodici aventi carattere prevalentemente politico o sindacale o culturale o religioso o sportivo;
 
 80) materiali e prodotti dell'industria lapidea in qualsiasi forma o grado di lavorazione;
 
@@ -313,6 +315,8 @@ SERVIZI
 6) somministrazioni di alimenti e bevande effettuate nelle mense aziendali o mediante distributori automatici collocati in stabilimenti e uffici;
 
 7) prestazioni di servizi effettuati in dipendenza di contratti di appalto relativi alla costruzione dei fabbricati di cui al n. 77) della parte seconda.
+
+8) prestazioni di servizi relativi alla fornitura e distribuzione di calore-energia per uso domestico.
 
 (1) NOTA SOPPRESSA DAL D.L. 18 MARZO 1976, N. 46, CONVERTITO CON MODIFICAZIONI DALLA L. 10 MAGGIO 1976, N. 249.
 

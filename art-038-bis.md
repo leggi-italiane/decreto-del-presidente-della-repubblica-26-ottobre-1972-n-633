@@ -8,9 +8,7 @@ Il contribuente puo' ottenere il rimborso in relazione a periodi inferiori all'a
 
 1) quando esercita esclusivamente o prevalentemente attivita' che comportano l'effettuazione di operazioni soggette all'imposta con aliquote inferiori a quelle dell'imposta relativa agli acquisti e alle importazioni;
 
-2) quando esercita esclusivamente o prevalentemente attivita' che comportano l'effettuazione di operazioni non imponibili di cui alle lettere a) e b) dell'art. 8, al primo comma dell'art. 8-bis o al primo comma dell'art. 9, ovvero di operazioni esenti di cui al n. 10) dell'art. 10;
-
-3) quando ha effettuato operazioni non imponibili di cui alla lettera c) dell'art. 8, al secondo comma dell'art. 8-bis o al secondo comma dell'art. 9 per un ammontare superiore al 60 per cento dell'ammontare complessivo di tutte le operazioni effettuate.
+2) quando ha effettuato operazioni non imponibili di cui agli articoli 8, 8-bis e 9 ed operazioni esenti di cui ai numeri 10) e 11) dell'art. 10 per un ammontare superiore al 50 per cento dell'ammontare complessivo di tutte le operazioni effettuate.
 
 Ai rimborsi previsti nei commi precedenti provvede il competente ufficio utilizzando i fondi della riscossione, eventualmente aumentati delle somme riscosse da altri uffici dell'imposta sul valore aggiunto. Ai fini della formazione della giacenza occorrente per l'effettuazione dei rimborsi e' autorizzata dilazione per il versamento all'erario dell'imposta riscossa. Ai rimborsi puo' in ogni caso provvedersi con i normali stanziamenti di bilancio.
 
