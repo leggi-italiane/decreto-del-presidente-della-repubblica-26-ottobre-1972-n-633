@@ -84,7 +84,7 @@
 - [TITOLO QUINTO · IMPORTAZIONI](altro/chp_V.md)
 - [Art. 67. · Importazioni](art-067.md)
 - [Art. 68. · Importazioni non soggette all'imposta.](art-068.md)
-- [art. 69](art-069.md)
+- [Art. 69. · Determinazione dell'imposta.](art-069.md)
 - [Art. 70. · Applicazione dell'imposta](art-070.md)
 - [TITOLO SESTO · DISPOSIZIONI VARIE](altro/chp_VI.md)
 - [Art. 71. · Operazioni con lo Stato della Citta' del Vaticano e con la Repubblica di San Marino](art-071.md)
