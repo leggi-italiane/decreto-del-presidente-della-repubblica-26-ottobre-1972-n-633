@@ -314,9 +314,11 @@ SERVIZI
 
 6) NUMERO SOPPRESSO DALLA L. 22 DICEMBRE 1980, N. 889;
 
-7) prestazioni di servizi effettuati in dipendenza di contratti di appalto relativi alla costruzione dei fabbricati di cui al n. 77) della parte seconda.
+7) prestazioni di servizi effettuati in dipendenza di contratti di appalto relativi alla costruzione dei fabbricati di cui al n. 77) della parte seconda;
 
 8) prestazioni di servizi relativi alla fornitura e distribuzione di calore-energia per uso domestico.
+
+9) prestazioni di trasporto eseguite con i mezzi di cui alla legge 23 giugno 1927, n. 1110 e al regio decreto-legge 7 settembre 1938, n. 1696, convertito nella legge 5 gennaio 1939, n. 8.
 
 (1) NOTA SOPPRESSA DAL D.L. 18 MARZO 1976, N. 46, CONVERTITO CON MODIFICAZIONI DALLA L. 10 MAGGIO 1976, N. 249.
 
