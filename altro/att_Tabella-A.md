@@ -168,9 +168,9 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 20) mangimi semplici di origine vegetale; mangimi integrati contenenti cereali e/o relative farine e/o zucchero; mangimi composti semplici contenenti, in misura superiore al 50%, cereali compresi nella presente parte della tabella;
 
-21) case di abitazione non di lusso secondo i criteri di cui al decreto del Ministro dei lavori pubblici 2 agosto 1969, pubblicato nella Gazzetta Ufficiale n. 218 del 27 agosto 1969, ancorche' non ultimate, purche' permanga l'originaria destinazione, in presenza delle condizioni di cui alla nota II-bis) all'articolo 1 della tariffa, parte prima, allegata al testo unico delle disposizioni concernenti l'imposta di registro, approvato con decreto del Presidente della Repubblica 26 aprile 1986, n. 131. In caso di dichiarazione mendace nell'atto di acquisto, ovvero di rivendita nel quinquennio dalla data dell'atto, si applicano le disposizioni indicate nella predetta nota; 21-bis) costruzioni rurali di cui all'articolo 39 del testo unico delle imposte sui redditi, approvato con decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, cedute da imprese costruttrici, ancorche' non ultimate, purche' permanga l'originaria destinazione;
+21) case di abitazione non di lusso secondo i criteri di cui al decreto del Ministro dei lavori pubblici 2 agosto 1969, pubblicato nella Gazzetta Ufficiale n. 218 del 27 agosto 1969, ancorche' non ultimate, purche' permanga l'originaria destinazione, in presenza delle condizioni di cui alla nota II-bis) all'articolo 1 della tariffa, parte prima, allegata al testo unico delle disposizioni concernenti l'imposta di registro, approvato con decreto del Presidente della Repubblica 26 aprile 1986, n. 131. In caso di dichiarazione mendace nell'atto di acquisto, ovvero di rivendita nel quinquennio dalla data dell'atto, si applicano le disposizioni indicate nella predetta nota;
 
-21-bis) costruzioni rurali di cui all'articolo 39 del testo unico delle imposte sui redditi, approvato con decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, cedute da imprese costruttrici, ancorche' non ultimate, purche' permanga l'originaria destinazione;
+21-bis) costruzioni rurali destinate ad uso abitativo del proprietario del terreno o di altri addetti alle coltivazioni dello stesso o all'allevamento del bestiame e alle attivita' connesse, cedute da imprese costruttrici, ancorche' non ultimate, purche' permanga l'originaria destinazione, sempre che ricorrano le condizioni di cui all'articolo 9, comma 3, lettere c) ed e), del decreto-legge 30 dicembre 1993, n. 557, convertito, con modificazioni, dalla legge 26 febbraio 1994, n. 133;
 
 22) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
@@ -200,7 +200,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 35) prestazioni relative alla composizione, legatoria e stampa dei giornali quotidiani, libri, periodici, edizioni musicali a stampa, carte geografiche, atti e pubblicazioni della Camera dei deputati e del Senato della Repubblica;
 
-36) canoni di abbonamento alle radiodiffusioni circolari (\*\*); prestazioni di servizi delle radiodiffusioni aventi carattere prevalentemente politico, sindacale, culturale, religioso, sportivo, didattico o ricreativo effettuate ai sensi dell'art. 19, lettere b) e c), della legge 14 aprile 1975, n. 103;
+36) canoni di abbonamento alle radiodiffusioni circolari pubbliche (\*\*); prestazioni di servizi delle radiodiffusioni pubbliche aventi carattere prevalentemente politico, sindacale, culturale, religioso, sportivo, didattico o ricreativo effettuate ai sensi dell'art. 19, lettere b) e c), della legge 14 aprile 1975, n. 103;
 
 37) somministrazioni di alimenti e bevande effettuate nelle mense aziendali ed interaziendali, nelle mense delle scuole di ogni ordine e grado, nonche' nelle mense per indigenti anche se le somministrazioni sono eseguite sulla base di contratti di appalto o di apposite convenzioni;
 
@@ -212,7 +212,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 41) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
-41-bis) prestazioni socio-sanitarie, educative, di assistenza domiciliare o ambulatoriale o in comunita' e simili, in favore degli anziani ed inabili adulti, di tossicodipendenti e malati di AIDS, degli handicappati psicofisici, dei minori, anche coinvolti in situazioni di disadattamento e di devianza, rese da organismi di diritto pubblico, da istituzioni sanitarie riconosciute che erogano assistenza pubblica previste dall'articolo 41 della legge 23 dicembre 1978, n. 833, o da enti aventi finalita' di assistenza sociale, nonche' da cooperative e loro consorzi, sia direttamente che in esecuzione di contratti di appalto e di convenzioni in generale.(75) 41-ter. Prestazioni di servizi dipendenti da contratti di appalto aventi ad oggetto la realizzazione delle opere direttamente finalizzate al superamento o alla eliminazione delle barriere architettoniche.
+41-bis) prestazioni socio-sanitarie, educative, di assistenza domiciliare o ambulatoriale o in comunita' e simili, in favore degli anziani ed inabili adulti, di tossicodipendenti e malati di AIDS, degli handicappati psicofisici, dei minori, anche coinvolti in situazioni di disadattamento e di devianza, rese da organismi di diritto pubblico, da istituzioni sanitarie riconosciute che erogano assistenza pubblica previste dall'articolo 41 della legge 23 dicembre 1978, n. 833, o da enti aventi finalita' di assistenza sociale, nonche' da cooperative e loro consorzi, sia direttamente che in esecuzione di contratti di appalto e di convenzioni in generale;(75) 41-ter. Prestazioni di servizi dipendenti da contratti di appalto aventi ad oggetto la realizzazione delle opere direttamente finalizzate al superamento o alla eliminazione delle barriere architettoniche.
 
 \-------
 
@@ -466,15 +466,15 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9%
 
 118) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
-119) contratti di scrittura connessi con gli spettacoli teatrali;
-
-120) prestazioni rese ai clienti alloggiati nelle aziende alberghiere, escluse quelle classificate di lusso, e nei parchi di campeggio;
+119) contratti di scrittura connessi con gli spettacoli teatrali; 120) prestazioni rese ai clienti alloggiati nelle aziende alberghiere e nei parchi di campeggio nonche' prestazioni di maggiore comfort alberghiere rese a persone ricoverate in istituti sanitari;
 
 121) somministrazioni di alimenti e bevande nei pubblici esercizi, escluse quelle effettuate in pubblici esercizi di categoria lusso, compresi quelli alberghieri;
 
 122) prestazioni di servizi relativi alla fornitura e distribuzione di calore-energia per uso domestico;
 
 123) spettacoli cinematografici, spettacoli sportivi per ingressi di prezzo fino a lire 25.000 nette, spettacoli teatrali elencati al n. 4 della tariffa allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 640, spettacoli di burattini e marionette ovunque tenuti e attivita' circensi e dello spettacolo viaggiante;
+
+123-bis) servizi telefonici resi attraverso posti telefonici pubblici e telefoni a disposizione del pubblico;
 
 124) NUMERO SOPPRESSO DAL D.L. 30 DICEMBRE 1993, N. 557, CONVERTITO CON MODIFICAZIONI DALLA L. 26 FEBBRAIO 1994, N. 133;
 
