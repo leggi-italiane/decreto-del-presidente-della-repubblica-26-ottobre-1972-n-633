@@ -37,7 +37,7 @@
 - [Art. 26. · Variazioni dell'imponibile o dell'imposta](art-026.md)
 - [Art. 27. · Liquidazioni e versamenti mensili](art-027.md)
 - [Art. 30. · Versamento di conguaglio e rimborso dell'eccedenza](art-030.md)
-- [Art. 32. · Semplificazioni per i contribuenti minori relative alla fatturazione e alla registrazione](art-032.md)
+- [art. 32](art-032.md)
 - [Art. 33.](art-033.md)
 - [Art. 34. · (Regime speciale per i produttori agricoli).](art-034.md)
 - [Art. 35. · Inizio, variazione e cessazione di attivita'](art-035.md)
