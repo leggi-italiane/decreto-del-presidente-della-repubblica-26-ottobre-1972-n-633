@@ -10,6 +10,8 @@
 
 5. Per le prestazioni rese dalle agenzie di viaggio e turismo che agiscono in nome e per conto proprio relative a pacchetti turistici organizzati da altri soggetti e per le prestazioni dei mandatari senza rappresentanza di cui al secondo periodo del comma 1, l'imposta si applica sulla differenza, al netto dell'imposta, tra il prezzo del pacchetto turistico ed il corrispettivo dovuto all'agenzia di viaggio e turismo, comprensivi dell'imposta.
 
+5-bis. Per le operazioni rese dalle agenzie di viaggio e turismo relative a prestazioni di servizi turistici effettuati da altri soggetti, che non possono essere considerati pacchetti turistici ai sensi dell'articolo 2 del decreto legislativo 17 marzo 1995, n. 111, qualora precedentemente acquisite nella disponibilita' dell'agenzia, l'imposta si applica, sempreche' dovuta, con le stesse modalita' previste dal comma 5.
+
 6. Se le prestazioni rese al cliente sono eseguite in tutto o in parte fuori della Comunita' economica europea la parte della prestazione della agenzia di viaggio ad essa corrispondente non e' soggetta ad imposta a norma dell'articolo 9.
 
 7. Per le operazioni di cui al comma 1 deve essere emessa fattura ai sensi dell'articolo 21, senza separata indicazione dell'imposta, considerando quale momento impositivo il pagamento integrale del corrispettivo o l'inizio del viaggio o del soggiorno se antecedente.
