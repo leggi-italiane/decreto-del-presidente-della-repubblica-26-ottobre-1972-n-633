@@ -196,7 +196,7 @@ ALTRI PRODOTTI
 
 37) melassi destinati all'alimentazione umana od animale (v. d. ex 17.03);
 
-38) prodotti a base di zucchero non contenenti cacao (caramelle, boli di gomma, pastigliaggi, torrone e simili) in confezioni non di pregio, quali carta, cartone, plastica, banda stagnata, alluminio o vetro comune (v.d. 17.04) ;
+38) prodotti a base di zucchero non contenenti cacao (caramelle, boli di gomma, pastigliaggi, torrone e simili) in confezioni non di pregio, quali carta, cartone, plastica, banda stagnata, alluminio o vetro comune (v.d. 17.04);
 
 39) cacao in polvere non zuccherato (v.d. 18.05);
 
@@ -206,13 +206,13 @@ ALTRI PRODOTTI
 
 42) preparazioni per l'alimentazione dei fanciulli, per usi dietetici o di cucina, a base di farine, amidi, fecole o estratti di malto, anche addizionate di cacao in misura inferiore al 50 per cento di peso (v. d. 19.02);
 
-43) paste alimentari (v. d. 19.03);
+43) NUMERO SOPPRESSO DALLA L. 22 DICEMBRE 1980, N. 889;
 
 44) tapioca, compresa quella di fecola di patate (v. d. 19.04);
 
 45) prodotti a base di cereali ottenuti per soffiatura o tostatura: "piffed rice", "corn flakes" e simili (v. d. 19.05);
 
-46) pane, biscotto di mare ed altri prodotti della panetteria ordinaria, senza aggiunta di zuccheri, miele, uova, materie grasse, formaggio o frutta (v. d. 19.07);
+46) NUMERO SOPPRESSO DALLA L. 22 DICEMBRE 1980, N. 889;
 
 47) prodotti della panetteria fine, della pasticceria e della biscotteria, anche addizionati di cacao in qualsiasi proporzione (v.
 
@@ -266,7 +266,7 @@ d. 23.03);
 
 70) foraggi melassati o zuccherati; altre preparazioni del genere di quelle utilizzate nella alimentazione degli animali (v.d. 23.07);
 
-71) salgemma, sale di salina, sale marino, sale preparato da tavola; cloruro di sodio puro; acque madri di saline; acqua di mare (v.d. 25.01);
+71) NUMERO SOPPRESSO DALLA L. 22 DICEMBRE 1980, N. 889;
 
 72) lecitine destinate all'alimentazione umana od animale (v.d. ex 29.04);
 
@@ -312,7 +312,7 @@ SERVIZI
 
 5) prestazioni di servizi mediante macchine agricole o aeromobili rese a imprese agricole singole o associate;
 
-6) somministrazioni di alimenti e bevande effettuate nelle mense aziendali o mediante distributori automatici collocati in stabilimenti e uffici;
+6) NUMERO SOPPRESSO DALLA L. 22 DICEMBRE 1980, N. 889;
 
 7) prestazioni di servizi effettuati in dipendenza di contratti di appalto relativi alla costruzione dei fabbricati di cui al n. 77) della parte seconda.
 
