@@ -476,7 +476,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 122) prestazioni di servizi relativi alla fornitura e distribuzione di calore-energia per uso domestico;
 
-123) spettacoli cinematografici, spettacoli sportivi per ingressi di prezzo fino a lire 25.000 nette, spettacoli teatrali elencati al n. 4 della tariffa allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 640, spettacoli di burattini e marionette ovunque tenuti e attivita' circensi e dello spettacolo viaggiante;
+123) Spettacoli teatrali di qualsiasi tipo, compresi opere liriche, balletto, prosa, operetta, commedia musicale, rivista; concerti vocali e strumentali; attivita' circensi e dello spettacolo viaggiante, spettacoli di burattini e marionette ovunque tenuti;
 
 123-bis) servizi telefonici resi attraverso posti telefonici pubblici e telefoni a disposizione del pubblico;
 
@@ -516,9 +516,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 127-quinquiesdecies) fabbricati o porzioni di fabbricati sui quali sono stati eseguiti interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo, ceduti dalle imprese che hanno effettuato gli interventi;
 
-127-sexiesdecies) prestazioni di gestione, stoccaggio e deposito temporaneo, previste dall'articolo 6, comma 1, lettere d), l) e m), del decreto legislativo 5 febbraio 1997, n. 22, di rifiuti urbani di cui all'articolo 7, comma 2, e di rifiuti speciali di cui all'articolo 7, comma 3, lettera g), del medesimo decreto , nonche' prestazioni di gestione di impianti di fognatura e depurazione;
-
-127-septiesdecies) oggetti d'arte, di antiquariato, da collezione, importati; oggetti d'arte di cui alla lettera a) della tabella allegata al decreto-legge 23 febbraio 1995, n. 41, convertito, con modificazioni, dalla legge 22 marzo 1995, n. 85, ceduti dagli autori, dai loro eredi o legatari.
+127-sexiesdecies) prestazioni di gestione, stoccaggio e deposito temporaneo, previste dall'articolo 6, comma 1, lettere d), l) e m), del decreto legislativo 5 febbraio 1997, n. 22, di rifiuti urbani di cui all'articolo 7, comma 2, e di rifiuti speciali di cui all'articolo 7, comma 3, lettera g), del medesimo decreto, nonche' prestazioni di gestione di impianti di fognatura e depurazione; (90) 127-septiesdecies) oggetti d'arte, di antiquariato, da collezione, importati; oggetti d'arte di cui alla lettera a) della tabella allegata al decreto-legge 23 febbraio 1995, n. 41, convertito, con modificazioni, dalla legge 22 marzo 1995, n. 85, ceduti dagli autori, dai loro eredi o legatari.
 
 Visto, il Ministro delle finanze
 

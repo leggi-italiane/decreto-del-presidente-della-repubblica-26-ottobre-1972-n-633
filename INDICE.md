@@ -82,6 +82,7 @@
 - [Art. 74. · Disposizioni relative a particolari settori](art-074.md)
 - [Art. 74-bis. · Disposizioni per il fallimento e la liquidazione coatta amministrativa.](art-074-bis.md)
 - [Art. 74-ter. · (Disposizioni per le agenzie di viaggio e turismo).](art-074-ter.md)
+- [Art. 74-quater.](art-074-quater.md)
 - [Art. 75. · Norme applicabili](art-075.md)
 - [TITOLO SETTIMO · DISPOSIZIONI TRANSITORIE E FINALI](altro/chp_VII.md)
 - [Art. 76. · Istituzione e decorrenza dell'imposta](art-076.md)
@@ -106,3 +107,4 @@
 - [firme](altro/conclusions.md)
 - [TABELLA A (\*)](altro/att_Tabella-A.md)
 - [TABELLA B](altro/att_Tabella-B.md)
+- [TABELLA C](altro/att_Tabella-C.md)
