@@ -12,4 +12,4 @@ d) le cessioni di apparati motori e loro componenti e ricambi, di beni destinati
 
 e) le prestazioni di servizi, compreso l'uso di bacini di carenaggio, relativi alla costruzione, manutenzione, riparazione, modificazione, trasformazione, assiemaggio, allestimento, arredamento, locazione e noleggio delle navi e degli aeromobili di cui alle lettere a), b) e c), nonche' degli apparati motori e loro componenti e ricambi e delle dotazioni di bordo.
 
-Per gli acquisti e le importazioni di beni e le prestazioni di servizi inerenti all'attivita' propria dei soggetti che effettuano le operazioni di cui al precedente comma si applicano le disposizioni del secondo comma dell'art. 8.
+Le disposizioni dell'ultimo comma dell'art. 7 e quelle del secondo comma dell'art. 8 si applicano, con riferimento all'ammontare complessivo dei corrispettivi delle operazioni indicate nel precedente comma, anche per gli acquisti di beni non ammortizzabili e di servizi fatti dai soggetti che effettuano le operazioni stesse nell'esercizio dell'attivita' propria dell'impresa.
