@@ -12,7 +12,7 @@ Agli effetti del presente articolo non sono considerati ammortizzabili i beni pe
 
 COMMA ABROGATO DAL D.L. 2 MARZO 1989, N. 69, CONVERTITO CON MODIFICAZIONI DALLA L. 27 APRILE 1989, N. 154.
 
-Se i beni ammortizzabili sono acquisiti in dipendenza di atti di fusione, di scissione, di cessione di aziende, compresi i complessi aziendali relativi ai singoli rami dell'impresa, ovvero di conferimento, le disposizioni di cui ai precedenti commi si applicano con riferimento alla data in cui i beni sono stati acquistati dalla societa' incorporata o dalle societa' partecipanti alla fusione, dalla societa' scissa o dal soggetto cedente o conferente. I soggetti cedenti o conferenti sono obbligati a fornire ai cessionari o conferitari i dati rilevanti ai fini delle rettifiche.
+Se i beni ammortizzabili o comunque gli immobili sono acquisiti in dipendenza di atti di fusione, di scissione, di cessione di aziende, compresi i complessi aziendali relativi ai singoli rami dell'impresa, ovvero di conferimento, le disposizioni di cui ai precedenti commi si applicano con riferimento alla data in cui i beni sono stati acquistati dalla societa' incorporata o dalle societa' partecipanti alla fusione, dalla societa' scissa o dal soggetto cedente o conferente. I soggetti cedenti o conferenti sono obbligati a fornire ai cessionari o conferitari i dati rilevanti ai fini delle rettifiche.
 
 AGGIORNAMENTO (20)
 

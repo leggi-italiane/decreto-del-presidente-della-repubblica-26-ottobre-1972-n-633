@@ -144,7 +144,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 8) frutta commestibili, fresche o secche o temporaneamente conservate; frutta, anche cotte, congelate o surgelate senza aggiunta di zuccheri (v.d. da 08.01 a 08.03 - ex 08.04 - da 08.05 a 08.12);
 
-9) frumento, compreso quello segalato, segala; granturco; riso; risone; orzo, avena, grano saraceno, miglio, scagliola, sorgo ed altri cereali minori destinati ad uso zootecnico (v.d. 10.01 - 10.02 - ex 10.03 - ex 10.04 10.05 - ex 10.06 - ex 10.07);
+9) frumento, compreso quello segalato, segala; granturco; riso; risone; orzo, avena, grano saraceno, miglio, scagliola, sorgo ed altri cereali minori destinati ad uso zootecnico (v.d. 10.01 - 10.02 - ex 10.03 - ex 10.04 10.05 - ex 10.06 - ex 10.07 , ex 21.07.02) ;
 
 10) farine e semole di frumento, granturco e segala; farine di orzo; farine di avena, farine di riso e di altri cereali minori destinate ad uso zootecnico (v.d. ex 11.01 - ex 11.02);
 
@@ -190,7 +190,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 30) apparecchi di ortopedia (comprese le cinture medico-chirurgiche); oggetti ed apparecchi per fratture (docce, stecche e simili); oggetti ed apparecchi di protesi dentaria, oculistica ed altre; apparecchi per facilitare l'audizione ai sordi ed altri apparecchi da tenere in mano, da portare sulla persona o da inserire nell'organismo, per compensare una deficienza o una infermita' (v.d. 90.19);
 
-31) poltrone e veicoli simili per invalidi, anche con motore o altro meccanismo di propulsione (v.d. 87.11), compresi i servoscala per handicappati;
+31) poltrone e veicoli simili per invalidi anche con motore o altro meccanismo di propulsione (v.d. 87.11), intendendosi compresi i servoscala e altri mezzi simili atti al superamento di barriere architettoniche per soggetti con ridotte o impedite capacita' motorie nonche' le prestazioni rese da officine per adattare i veicoli dei titolari di patenti speciali e relativi accessori e strumenti montati sul veicolo; veicoli di cilindrata fino a 2000 centimetri cubici, se con motore a benzina, e a 2500 centimetri cubici, se con motore diesel, adattati ad invalidi, titolari di patente F per ridotte o impedite capacita' motorie;
 
 32) gas per uso terapeutico; reni artificiali;
 
@@ -200,7 +200,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 35) prestazioni relative alla composizione, legatoria e stampa dei giornali quotidiani, libri, periodici, edizioni musicali a stampa, carte geografiche, atti e pubblicazioni della Camera dei deputati e del Senato della Repubblica;
 
-36) canoni di abbonamento alle radiodiffusioni circolari pubbliche (\*\*); prestazioni di servizi delle radiodiffusioni pubbliche aventi carattere prevalentemente politico, sindacale, culturale, religioso, sportivo, didattico o ricreativo effettuate ai sensi dell'art. 19, lettere b) e c), della legge 14 aprile 1975, n. 103;
+36) canoni di abbonamento alle radiodiffusioni circolari con esclusione di quelle trasmesse in forma codificata (\*\*); prestazioni di servizi delle radiodiffusioni con esclusione di quelle trasmesse in forma codificata aventi carattere prevalentemente politico, sindacale, culturale, religioso, sportivo, didattico o ricreativo effettuate ai sensi dell'art. 19, lettere b) e c), della legge 14 aprile 1975, n. 103;
 
 37) somministrazioni di alimenti e bevande effettuate nelle mense aziendali ed interaziendali, nelle mense delle scuole di ogni ordine e grado, nonche' nelle mense per indigenti anche se le somministrazioni sono eseguite sulla base di contratti di appalto o di apposite convenzioni;
 
@@ -212,7 +212,9 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 41) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
-41-bis) prestazioni socio-sanitarie, educative, di assistenza domiciliare o ambulatoriale o in comunita' e simili, in favore degli anziani ed inabili adulti, di tossicodipendenti e malati di AIDS, degli handicappati psicofisici, dei minori, anche coinvolti in situazioni di disadattamento e di devianza, rese da organismi di diritto pubblico, da istituzioni sanitarie riconosciute che erogano assistenza pubblica previste dall'articolo 41 della legge 23 dicembre 1978, n. 833, o da enti aventi finalita' di assistenza sociale, nonche' da cooperative e loro consorzi, sia direttamente che in esecuzione di contratti di appalto e di convenzioni in generale;(75) 41-ter. Prestazioni di servizi dipendenti da contratti di appalto aventi ad oggetto la realizzazione delle opere direttamente finalizzate al superamento o alla eliminazione delle barriere architettoniche.
+41-bis prestazioni socio-sanitarie, educative, comprese quelle di assistenza domiciliare o ambulatoriale o in comunita' e simili o ovunque rese, in favore degli anziani ed inabili adulti, di tossicodipendenti e malati di AIDS, degli handicappati psicofisici, dei minori, anche coinvolti in situazioni di disadattamento e di devianza, rese da cooperative e loro consorzi, sia direttamente che in esecuzione di contratti di appalto e di convenzioni in generale;
+
+41-ter. Prestazioni di servizi dipendenti da contratti di appalto aventi ad oggetto la realizzazione delle opere direttamente finalizzate al superamento o alla eliminazione delle barriere architettoniche.
 
 \-------
 
@@ -226,7 +228,7 @@ I canoni di abbonamento sono riscossi dall'ente concessionario, o per suo conto,
 
 PARTE III
 
-BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9%
+BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 1) Cavalli, asini muli e bardotti, vivi (v.d. 01.01);
 
@@ -466,7 +468,9 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9%
 
 118) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
-119) contratti di scrittura connessi con gli spettacoli teatrali; 120) prestazioni rese ai clienti alloggiati nelle aziende alberghiere e nei parchi di campeggio nonche' prestazioni di maggiore comfort alberghiere rese a persone ricoverate in istituti sanitari;
+119) contratti di scrittura connessi con gli spettacoli teatrali;
+
+120) prestazioni rese ai clienti alloggiati nelle aziende alberghiere e nei parchi di campeggio nonche' prestazioni di maggiore comfort alberghiere rese a persone ricoverate in istituti sanitari;
 
 121) somministrazioni di alimenti e bevande nei pubblici esercizi, escluse quelle effettuate in pubblici esercizi di categoria lusso, compresi quelli alberghieri;
 
@@ -475,6 +479,8 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9%
 123) spettacoli cinematografici, spettacoli sportivi per ingressi di prezzo fino a lire 25.000 nette, spettacoli teatrali elencati al n. 4 della tariffa allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 640, spettacoli di burattini e marionette ovunque tenuti e attivita' circensi e dello spettacolo viaggiante;
 
 123-bis) servizi telefonici resi attraverso posti telefonici pubblici e telefoni a disposizione del pubblico;
+
+123-ter canoni di abbonamento alle radiodiffusioni circolari trasmesse in forma codificata;
 
 124) NUMERO SOPPRESSO DAL D.L. 30 DICEMBRE 1993, N. 557, CONVERTITO CON MODIFICAZIONI DALLA L. 26 FEBBRAIO 1994, N. 133;
 
