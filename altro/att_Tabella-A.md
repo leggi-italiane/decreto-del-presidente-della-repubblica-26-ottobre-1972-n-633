@@ -208,6 +208,8 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 40) prestazioni di servizi dipendenti da contratti di appalto relativi alla ricostruzione pubblica e privata finalizzati a realizzare gli obiettivi della legge 4 novembre 1963, n. 1457 e successive modificazioni nonche' del decreto-legge 26 maggio 1984, n. 159, convertito, con modificazioni, nella legge 24 luglio 1984, n. 363, e successive integrazioni e modificazioni.
 
+41) gas metano usato come combustibile per usi domestici di cottura dei cibi e per produzione di acqua calda di cui alla tariffa T1, prevista dal provvedimento del Comitato interministeriale prezzi (CIP) n. 37 del 26 giugno 1986; gas di petrolio liquefatti contenuti in bombole da 10 e 15 kg.
+
 \-------
 
 (\*) L'aliquota agevolata e' applicabile fino al 31 dicembre 1985. (\*) L'aliquota agevolata e' applicabile fino al 31 dicembre 1985. (\*\*) L'imposta con l'aliquota ridotta si applica esclusivamente per i canoni di abbonamento alle radiodiffusioni circolari e sulla base imponibile costituita dalla quota spettante, ai sensi delle vigenti disposizioni, all'ente concessionario del servizio; si applicano le disposizioni di cui agli articoli 22 e 24.
