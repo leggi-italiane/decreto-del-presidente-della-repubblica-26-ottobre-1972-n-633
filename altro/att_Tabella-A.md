@@ -154,7 +154,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 14) margarina animale o vegetale (v.d. ex 15.13);
 
-15) paste alimentari; crackers e fette biscottate; pane, biscotto di mare e altri prodotti della panetteria ordinaria anche contenenti ingredienti e sostanze ammessi dal titolo III della legge 4 luglio 1967, n. 580, senza aggiunta di zuccheri, miele, uova o formaggio;
+(15) paste alimentari; crackers e fette biscottate; pane, biscotto di mare e altri prodotti della panetteria ordinaria anche contenenti ingredienti e sostanze ammessi dal titolo III della legge 4 luglio 1967, n. 580, senza aggiunta di zuccheri, miele, uova o formaggio;
 
 16) pomodori pelati e conserve di pomodori (v.d. ex 20.02);
 
@@ -270,7 +270,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 19) prodotti di origine animale, non nominati ne' compresi altrove, esclusi tendini, nervi, ritagli ed altri simili cascami di pelli non conciate (v.d. ex 05.15);
 
-20) bulbi, tuberi, radici tuberose, zampe e rizomi, allo stato di riposo vegetativo, in vegetazione o fioriti; altre piante e radici vive, comprese le talee e le marze (v.d. 06.01 - 06.02);
+20) bulbi, tuberi, radici tuberose, zampe e rizomi, allo stato di riposo vegetativo, in vegetazione o fioriti, altre piante e radici vive, comprese le talee e le marze, fiori e boccioli di fiori recisi, per mazzi o per ornamenti, freschi, fogliami, foglie, rami ed altre parti di piante, erbe, muschi e licheni, per mazzi o per ornamenti, freschi (v.d. ex 06.01 - 06.02. ex 06.03 - 06.04);
 
 21) ortaggi e piante mangerecce, esclusi i tartufi, disseccati, disidratati o evaporati macinati o polverizzati, ma non altrimenti preparati; radici di manioca, d'arrow-root e di salep, topinambur, patate dolci ed altre simili radici e tuberi ad alto tenore di amido o d'inulina, anche secchi o tagliati in pezzi; midollo della palma a sago (v.d. ex 07.04 - 07.06);
 
@@ -470,7 +470,9 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 119) contratti di scrittura connessi con gli spettacoli teatrali;
 
-120) prestazioni rese ai clienti alloggiati nelle aziende alberghiere e nei parchi di campeggio nonche' prestazioni di maggiore comfort alberghiere rese a persone ricoverate in istituti sanitari; 121) somministrazioni di alimenti e bevande, escluse quelle effettuate in pubblici esercizi di categoria lusso; prestazioni di servizi dipendenti da contratti di appalto aventi ad oggetto forniture o somministrazioni di alimenti e bevande;
+120) prestazioni rese ai clienti alloggiati nelle aziende alberghiere e nei parchi di campeggio nonche' prestazioni di maggiore comfort alberghiere rese a persone ricoverate in istituti sanitari;
+
+121) somministrazioni di alimenti e bevande, escluse quelle effettuate in pubblici esercizi di categoria lusso; prestazioni di servizi dipendenti da contratti di appalto aventi ad oggetto forniture o somministrazioni di alimenti e bevande;
 
 122) prestazioni di servizi relativi alla fornitura e distribuzione di calore-energia per uso domestico;
 
@@ -508,9 +510,9 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 127-undecies) case di abitazione non di lusso secondo i criteri di cui al decreto del Ministro dei lavori pubblici 2 agosto 1969, pubblicato nella Gazzetta Ufficiale n. 218 del 27 agosto 1969 anche se assegnate in proprieta' o in godimento a soci da cooperative edilizie e loro consorzi, ancorche' non ultimate, purche' permanga l'originaria destinazione, qualora non ricorrano le condizioni richiamate nel numero 21) della parte seconda della presente tabella; fabbricati o porzioni di fabbricato, diversi dalle predette case di abitazione, di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni ed integrazioni, ancorche' non ultimati, purche' permanga l'originaria destinazione, ceduti da imprese costruttrici;
 
-127-duodecies) NUMERO SOPPRESSO DAL D.L. 22 MAGGIO 1993, N. 155, CONVERTITO CON MODIFICAZIONI DALLA L. 19 LUGLIO 1993, N. 243;
+127-duodecies) prestazioni di servizi aventi ad oggetto la realizzazione di interventi di manutenzione straordinaria di cui all'articolo 31, primo comma, lettera b), della legge 5 agosto 1978, n. 457, agli edifici di edilizia residenziale pubblica;
 
-127-terdecies) beni, escluse le materie prime e semilavorate, forniti per la realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo; (69) 127-quaterdicies) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione di case di abitazione di cui al numero 127-undecies) e alla realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo;
+127-terdecies) beni, escluse le materie prime e semilavorate, forniti per la realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo;(69) 127-quaterdicies) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione di case di abitazione di cui al numero 127-undecies) e alla realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo;
 
 127-quinquiesdecies) fabbricati o porzioni di fabbricati sui quali sono stati eseguiti interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo, ceduti dalle imprese che hanno effettuato gli interventi;
 
