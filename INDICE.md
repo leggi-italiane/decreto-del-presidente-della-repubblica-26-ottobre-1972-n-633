@@ -65,6 +65,7 @@
 - [Art. 50.](art-050.md)
 - [TITOLO QUARTO · ACCERTAMENTO E RISCOSSIONE](altro/chp_IV.md)
 - [Art. 51. · Attribuzioni e poteri degli uffici dell'imposta sul valore aggiunto](art-051.md)
+- [Art. 51-bis.](art-051-bis.md)
 - [Art. 52. · Accessi, ispezioni e verifiche](art-052.md)
 - [Art. 53. · Presunzioni di cessione e di acquisto](art-053.md)
 - [Art. 54. · Rettifica delle dichiarazioni](art-054.md)
