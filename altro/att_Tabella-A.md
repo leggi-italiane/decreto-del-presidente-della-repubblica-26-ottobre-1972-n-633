@@ -168,7 +168,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 20) mangimi semplici di origine vegetale; mangimi integrati contenenti cereali e/o relative farine e/o zucchero; mangimi composti semplici contenenti, in misura superiore al 50%, cereali compresi nella presente parte della tabella;
 
-21) case di abitazione non di lusso secondo i criteri di cui al decreto del Ministro dei lavori pubblici 2 agosto 1969, pubblicato nella Gazzetta Ufficiale n. 218 del 27 agosto 1969, ancorche' non ultimate, purche' permanga l'originaria destinazione, in presenza delle condizioni di cui alla nota II-bis) all'articolo 1 della tariffa, parte prima, allegata al testo unico delle disposizioni concernenti l'imposta di registro, approvato con decreto del Presidente della Repubblica 26 aprile 1986, n. 131. In caso di dichiarazione mendace nell'atto di acquisto, ovvero di rivendita nel quinquennio dalla data dell'atto, si applicano le disposizioni indicate nella predetta nota;
+21) case di abitazione non di lusso secondo i criteri di cui al decreto del Ministro dei lavori pubblici 2 agosto 1969, pubblicato nella Gazzetta Ufficiale n. 218 del 27 agosto 1969, ancorche' non ultimate, purche' permanga l'originaria destinazione, in presenza delle condizioni di cui alla nota II-bis) all'articolo 1 della tariffa, parte prima, allegata al testo unico delle disposizioni concernenti l'imposta di registro, approvato con decreto del Presidente della Repubblica 26 aprile 1986, n. 131. In caso di dichiarazione mendace nell'atto di acquisto, ovvero di rivendita nel quinquennio dalla data dell'atto, si applicano le disposizioni indicate nella predetta nota; 21-bis) costruzioni rurali di cui all'articolo 39 del testo unico delle imposte sui redditi, approvato con decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, cedute da imprese costruttrici, ancorche' non ultimate, purche' permanga l'originaria destinazione;
 
 21-bis) costruzioni rurali di cui all'articolo 39 del testo unico delle imposte sui redditi, approvato con decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, cedute da imprese costruttrici, ancorche' non ultimate, purche' permanga l'originaria destinazione;
 
@@ -176,9 +176,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 23) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
-24) beni, escluse le materie prime e semilavorate, forniti per la costruzione, anche in economia, dei fabbricati di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni, delle costruzioni rurali di cui al numero 21-bis) e, fino al 31 dicembre 1996, quelli forniti per la realizzazione degli interventi di recupero del patrimonio pubblico e privato danneggiato dai movimenti sismici del 29 aprile, del 7 e dell'11 maggio 1984
-
-;
+24) beni, escluse le materie prime e semilavorate, forniti per la costruzione, anche in economia, dei fabbricati di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni, delle costruzioni rurali di cui al numero 21-bis) e, fino al 31 dicembre 1996, quelli forniti per la realizzazione degli interventi di recupero del patrimonio pubblico e privato danneggiato dai movimenti sismici del 29 aprile, del 7 e dell'11 maggio 1984;
 
 25) NUMERO SOPPRESSO DAL D.L. 30 DICEMBRE 1993, N. 557, CONVERTITO CON MODIFICAZIONI DALLA L. 26 FEBBRAIO 1994, N. 133;
 
@@ -214,7 +212,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 41) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
-41-bis) prestazioni di carattere socio-sanitario ed educativo rese da cooperative sociali e loro consorzi;
+41-bis) prestazioni socio-sanitarie, educative, di assistenza domiciliare o ambulatoriale o in comunita' e simili, in favore degli anziani ed inabili adulti, di tossicodipendenti e malati di AIDS, degli handicappati psicofisici, dei minori, anche coinvolti in situazioni di disadattamento e di devianza, rese da organismi di diritto pubblico, da istituzioni sanitarie riconosciute che erogano assistenza pubblica previste dall'articolo 41 della legge 23 dicembre 1978, n. 833, o da enti aventi finalita' di assistenza sociale, nonche' da cooperative e loro consorzi, sia direttamente che in esecuzione di contratti di appalto e di convenzioni in generale.
 
 41-ter. Prestazioni di servizi dipendenti da contratti di appalto aventi ad oggetto la realizzazione delle opere direttamente finalizzate al superamento o alla eliminazione delle barriere architettoniche.
 
@@ -494,7 +492,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9%
 
 127-quater) prestazioni di allacciamento alle reti di teleriscaldamento realizzate in conformita' alla vigente normativa in materia di risparmio energetico;
 
-127-quinquies) opere di urbanizzazione primaria e secondaria elencate nell'articolo 4 della legge 29 settembre 1964, n. 847, integrato dall'articolo 44 della legge 22 ottobre 1971, n. 865; linee di trasporto metropolitane tramviarie ed altre linee di trasporto ad impianto fisso; impianti di produzione e reti di distribuzione calore-energia e di energia elettrica da fonte solare-fotovoltaica ed eolica; impianti di depurazione destinati ad essere collegati a reti fognarie anche intercomunali e ai relativi collettori di adduzione; edifici di cui all'articolo 1 della legge 19 luglio 1961, n. 659, assimilati ai fabbricati di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni, ...;
+127-quinquies) opere di urbanizzazione primaria e secondaria elencate nell'articolo 4 della legge 29 settembre 1964, n. 847, integrato dall'articolo 44 della legge 22 ottobre 1971, n. 865; linee di trasporto metropolitane tramviarie ed altre linee di trasporto ad impianto fisso; impianti di produzione e reti di distribuzione calore-energia e di energia elettrica da fonte solare-fotovoltaica ed eolica; impianti di depurazione destinati ad essere collegati a reti fognarie anche intercomunali e ai relativi collettori di adduzione; edifici di cui all'articolo 1 della legge 19 luglio 1961, n. 659, assimilati ai fabbricati di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni;
 
 127-sexies) beni, escluse materie prime e semilavorate, forniti per la costruzione delle opere, degli impianti e degli edifici di cui al numero 127-quinquies);
 
@@ -506,13 +504,11 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9%
 
 127-decies) francobolli da collezione e collezioni di francobolli;
 
-127-undecies) case di abitazione non di lusso secondo i criteri di cui al decreto del Ministro dei lavori pubblici 2 agosto 1969, pubblicato nella Gazzetta Ufficiale n. 218 del 27 agosto 1969 anche se assegnate in proprieta' o in godimento a soci da cooperative edilizie e loro consorzi,, ancorche' non ultimate, purche' permanga l'originaria destinazione, qualora non ricorrano le condizioni richiamate nel numero 21) della parte seconda della presente tabella; fabbricati o porzioni di fabbricato, diversi dalle predette case di abitazione, di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni ed integrazioni, ancorche' non ultimati, purche' permanga l'originaria destinazione, ceduti da imprese costruttrici;
+127-undecies) case di abitazione non di lusso secondo i criteri di cui al decreto del Ministro dei lavori pubblici 2 agosto 1969, pubblicato nella Gazzetta Ufficiale n. 218 del 27 agosto 1969 anche se assegnate in proprieta' o in godimento a soci da cooperative edilizie e loro consorzi, ancorche' non ultimate, purche' permanga l'originaria destinazione, qualora non ricorrano le condizioni richiamate nel numero 21) della parte seconda della presente tabella; fabbricati o porzioni di fabbricato, diversi dalle predette case di abitazione, di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni ed integrazioni, ancorche' non ultimati, purche' permanga l'originaria destinazione, ceduti da imprese costruttrici;
 
 127-duodecies) NUMERO SOPPRESSO DAL D.L. 22 MAGGIO 1993, N. 155, CONVERTITO CON MODIFICAZIONI DALLA L. 19 LUGLIO 1993, N. 243;
 
-127-terdecies) beni, escluse le materie prime e semilavorate, forniti per la realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo, ...;
-
-127-quaterdicies) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione di case di abitazione di cui al numero 127-undecies) e alla realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo, ...;
+127-terdecies) beni, escluse le materie prime e semilavorate, forniti per la realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo;(69) 127-quaterdicies) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione di case di abitazione di cui al numero 127-undecies) e alla realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo;
 
 127-quinquiesdecies) fabbricati o porzioni di fabbricati sui quali sono stati eseguiti interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo, ceduti dalle imprese che hanno effettuato gli interventi;
 
