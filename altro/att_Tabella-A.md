@@ -150,7 +150,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 12) semi e frutti oleosi destinati alla disoleazione, esclusi quelli di lino e di ricino e quelli frantumati (v.d. ex 12.01);
 
-12-bis) basilico, rosmarino e salvia, freschi, destinati all'alimentazione (v.d. ex 12.07)
+12-bis) basilico, rosmarino e salvia, freschi, destinati all'alimentazione (v.d. ex 12.07);
 
 13) olio d'oliva; oli vegetali destinati all'alimentazione umana od animale, compresi quelli greggi destinati direttamente alla raffinazione per uso alimentare (v.d. ex 15.07);
 
@@ -190,7 +190,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 30) apparecchi di ortopedia (comprese le cinture medico-chirurgiche); oggetti ed apparecchi per fratture (docce, stecche e simili); oggetti ed apparecchi di protesi dentaria, oculistica ed altre; apparecchi per facilitare l'audizione ai sordi ed altri apparecchi da tenere in mano, da portare sulla persona o da inserire nell'organismo, per compensare una deficienza o una infermita' (v.d. 90.19);
 
-31) poltrone e veicoli simili per invalidi anche con motore o altro meccanismo di propulsione (v.d. 87.11), intendendosi compresi i servoscala e altri mezzi simili atti al superamento di barriere architettoniche per soggetti con ridotte o impedite capacita' motorie nonche' le prestazioni rese da officine per adattare i veicoli, anche non nuovi di fabbrica, di proprieta' di titolari di patenti speciali, relativi accessori e strumenti montati sul veicolo medesimo; veicoli di cilindrata fino a 2000 centimetri cubici, se con motore a benzina, e a 2500 centimetri cubici, se con motore diesel, adattati ad invalidi, titolari di patente F per ridotte o impedite capacita' motorie;
+31) poltrone e veicoli simili per invalidi anche con motore o altro meccanismo di propulsione (v.d. 87.11), intendendosi compresi i servoscala e altri mezzi simili atti al superamento di barriere architettoniche per soggetti con ridotte o impedite capacita' motorie; motoveicoli di cui all'articolo 53, comma 1, lettere b), c) ed f), del decreto legislativo 30 aprile 1992, n. 285, nonche' autoveicoli di cui all'articolo 54, comma 1, lettere a), c) ed f), dello stesso decreto, di cilindrata fino a 2000 centimetri cubici se con motore a benzina, e a 2800 centimetri cubici se con motore diesel, anche prodotti in serie, adattati per la locomozione dei soggetti di cui all'articolo 3 della legge 5 febbraio 1992, n. 104, con ridotte o impedite capacita' motorie permanenti, ceduti ai detti soggetti o ai familiari di cui essi sono fiscalmente a carico, nonche' le prestazioni rese dalle officine per adattare i veicoli, anche non nuovi di fabbrica, compresi i relativi accessori e strumenti necessari per l'adattamento, effettuate nei confronti dei soggetti medesimi; autoveicoli di cui all'articolo 54, comma 1, lettere a), c) ed f), del decreto legislativo 30 aprile 1992, n. 285, di cilindrata fino a 2000 centimetri cubici se con motore a benzina, e a 2800 centimetri cubici se con motore diesel, ceduti a soggetti non vedenti e a soggetti sordomuti, ovvero ai familiari di cui essi sono fiscalmente a carico;
 
 32) gas per uso terapeutico; reni artificiali;
 
@@ -310,7 +310,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 38) coni di luppolo (v.d. ex 12.06);
 
-38-bis) piante allo stato vegetativo, di basilico, rosmarino e salvia (v.d. ex 12.07)
+38-bis) piante allo stato vegetativo, di basilico, rosmarino e salvia (v.d. ex 12.07);
 
 39) NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202;
 
@@ -376,7 +376,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 70) ortaggi e piante mangerecce (esclusi i tartufi) preparati o conservati senza aceto o acido acetico (v.d. ex 20.02);
 
-71) frutta congelate, con aggiunta di zuccheri (v.d. 20.03;
+71) frutta congelate, con aggiunta di zuccheri (v.d. 20.03);
 
 72) frutta, scorze di frutta, piante e parti di piante, cotte negli zuccheri o candite (sgocciolate, diacciate, cristallizzate) (v.d. 20.04);
 
@@ -462,7 +462,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 113) prodotti di origine minerale e chimico-industriale ed additivi per la nutrizione degli animali;
 
-114) medicinali pronti per l'uso umano o veterinario, ad eccezione dei prodotti omeopatici; sostanze farmaceutiche ed articoli di medicazione di cui le farmacie devono obbligatoriamente essere dotate secondo la farmacopea ufficiale;
+114) medicinali pronti per l'uso umano o veterinario, compresi i prodotti omeopatici; sostanze farmaceutiche ed articoli di medicazione di cui le farmacie devono obbligatoriamente essere dotate secondo la farmacopea ufficiale;
 
 115) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
@@ -474,9 +474,9 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 119) contratti di scrittura connessi con gli spettacoli teatrali;
 
-120) prestazioni rese ai clienti alloggiati nelle aziende alberghiere e nei parchi di campeggio nonche' prestazioni di maggiore comfort alberghiere rese a persone ricoverate in istituti sanitari;
+120) prestazioni rese ai clienti alloggiati nelle strutture ricettive di cui all'articolo 6 della legge 17 maggio 1983, n. 217, e successive modificazioni nonche' prestazioni di maggiore comfort alberghiere rese a persone ricoverate in istituti sanitari;
 
-121) somministrazioni di alimenti e bevande, escluse quelle effettuate in pubblici esercizi di categoria lusso; prestazioni di servizi dipendenti da contratti di appalto aventi ad oggetto forniture o somministrazioni di alimenti e bevande;
+121) somministrazioni di alimenti e bevande, ...; prestazioni di servizi dipendenti da contratti di appalto aventi ad oggetto forniture o somministrazioni di alimenti e bevande;
 
 122) prestazioni di servizi relativi alla fornitura e distribuzione di calore-energia per uso domestico;
 
