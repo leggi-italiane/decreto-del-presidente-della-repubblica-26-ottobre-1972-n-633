@@ -276,7 +276,7 @@ d. 23.03);
 
 76) gas ed energia elettrica per uso domestico;
 
-77) fabbricati e porzioni di fabbricati di cui all'art. 13 della legge 2 luglio 1949, n. 408, e successive modificazioni e aggiunte, ceduti dalle imprese costruttrici; beni, ad esclusione delle materie prime e semilavorate, forniti per la costruzione anche in economia dei fabbricati stessi;
+77) fabbricati e porzioni di fabbricati di cui all'art. 13 della legge 2 luglio 1949, n. 408, e successive modificazioni e aggiunte case rurali, ceduti dalle imprese costruttrici; beni, ad esclusione delle materie prime e semilavorate, forniti per la costruzione anche in economia dei fabbricati stessi;
 
 78) prodotti farmaceutici per la medicina umana o veterinaria, inclusi i vaccini, nonche' prodotti la cui vendita deve essere obbligatoriamente effettuata dalle farmacie;
 
