@@ -42,7 +42,7 @@ prevalente con tali filati o tessuti;
 
 16) autovetture ed autoveicoli di cui all'articolo 26, lettere
 
-a) e c) del decreto del Presidente della Repubblica 15 giugno 1959, n. 393, con motore di cilindrata superiore a 2000 cc. esclusi quelli adibiti ad uso pubblico; motocicli per uso privato con motore di cilindrata superiore a 500 cc.;
+a) e c) del decreto del Presidente della Repubblica 15 giugno 1959, n. 393, con motore di cilindrata superiore a 2000 cc. esclusi quelli adibiti ad uso pubblico; motocicli per uso privato con motore di cilindrata superiore a cc.;
 
 17) tabacchi lavorati;
 
