@@ -150,6 +150,8 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 12) semi e frutti oleosi destinati alla disoleazione, esclusi quelli di lino e di ricino e quelli frantumati (v.d. ex 12.01);
 
+12-bis) basilico, rosmarino e salvia, freschi, destinati all'alimentazione (v.d. ex 12.07)
+
 13) olio d'oliva; oli vegetali destinati all'alimentazione umana od animale, compresi quelli greggi destinati direttamente alla raffinazione per uso alimentare (v.d. ex 15.07);
 
 14) margarina animale o vegetale (v.d. ex 15.13);
@@ -308,6 +310,8 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 38) coni di luppolo (v.d. ex 12.06);
 
+38-bis) piante allo stato vegetativo, di basilico, rosmarino e salvia (v.d. ex 12.07)
+
 39) NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202;
 
 40) radici di cicoria, fresche o disseccate, anche tagliate, non torrefatte; carrube fresche o secche; noccioli di frutta e prodotti vegetali impiegati principalmente nell'alimentazione umana, non nominati ne' compresi altrove (v.d. ex 12.08);
@@ -372,7 +376,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 70) ortaggi e piante mangerecce (esclusi i tartufi) preparati o conservati senza aceto o acido acetico (v.d. ex 20.02);
 
-71) frutta congelate, con aggiunta di zuccheri (v.d. 20.03);
+71) frutta congelate, con aggiunta di zuccheri (v.d. 20.03;
 
 72) frutta, scorze di frutta, piante e parti di piante, cotte negli zuccheri o candite (sgocciolate, diacciate, cristallizzate) (v.d. 20.04);
 
@@ -512,7 +516,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 127-duodecies) prestazioni di servizi aventi ad oggetto la realizzazione di interventi di manutenzione straordinaria di cui all'articolo 31, primo comma, lettera b), della legge 5 agosto 1978, n. 457, agli edifici di edilizia residenziale pubblica;
 
-127-terdecies) beni, escluse le materie prime e semilavorate, forniti per la realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo;(69) 127-quaterdicies) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione di case di abitazione di cui al numero 127-undecies) e alla realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo;
+127-terdecies) beni, escluse le materie prime e semilavorate, forniti per la realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo; (69) 127-quaterdicies) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione di case di abitazione di cui al numero 127-undecies) e alla realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo;
 
 127-quinquiesdecies) fabbricati o porzioni di fabbricati sui quali sono stati eseguiti interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo, ceduti dalle imprese che hanno effettuato gli interventi;
 
