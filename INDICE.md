@@ -48,7 +48,7 @@
 - [Art. 37. · Presentazione delle dichiarazioni](art-037.md)
 - [Art. 38. · Esecuzione dei versamenti e dei rimborsi](art-038.md)
 - [Art. 38-bis. · Esecuzione dei rimborsi.](art-038-bis.md)
-- [art. 38-ter](art-038-ter.md)
+- [Art. 38-ter. · Esecuzione dei rimborsi a soggetti non residenti.](art-038-ter.md)
 - [art. 38-quater](art-038-quater.md)
 - [Art. 39. · Tenuta e conservazione dei registri e dei documenti](art-039.md)
 - [Art. 40. · Ufficio competente](art-040.md)
