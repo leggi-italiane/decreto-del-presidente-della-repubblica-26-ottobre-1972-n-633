@@ -162,7 +162,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%
 
 17) crusche, stacciature ed altri residui della vagliatura, della molitura o di altre lavorazioni dei cereali e dei legumi (v.d. 23.02);
 
-18) periodici, libri, edizioni musicali a stampa e carte geografiche; carta occorrente per la stampa degli stessi e degli atti e pubblicazioni della Camera dei deputati e del Senato della Repubblica;
+18) giornali quotidiani, libri, periodici, edizioni musicali a stampa e carte geografiche; carta occorrente per la stampa degli stessi e degli atti e pubblicazioni della Camera dei deputati e del Senato della Repubblica;
 
 19) fertilizzanti di cui alla legge 19 ottobre 1984, n. 748;
 
@@ -178,7 +178,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%
 
 25) fabbricati o porzioni di essi sui quali sono stati eseguiti interventi di recupero di cui all'art. 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alla lettera a) dello stesso articolo, ceduti dalle imprese che hanno effettuato gli interventi;
 
-26) assegnazioni di case di abitazione di cui all'art. 13 della legge 2 luglio 1949, n. 408, e successive modificazioni ed integrazioni, fatte a soci da cooperative edilizie e loro consorzi non fruenti di contributo dello Stato e degli enti pubblici territoriali, qualora non ricorrano i requisiti soggettivi e oggettivi richiesti per le assegnazioni a soci da parte di cooperative a contributo erariale;
+26) assegnazioni, anche in godimento, di case di abitazione di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni e integrazioni, fatte a soci da cooperative edilizie e loro consorzi;
 
 27) beni destinati alla ricostruzione pubblica e privata finalizzata a realizzare gli obiettivi della legge 4 novembre 1963, n. 1457, e successive modificazioni nonche' beni e servizi destinati alla ricostruzione ed al recupero del patrimonio pubblico e privato danneggiato dai movimenti sismici del 29 aprile e 7 e 11 maggio 1984, dalla deflagrazione provocata dall'incendio dei serbatoi di carburante dello stabilimento Agip-Petroli di Napoli e dai fenomeni franosi del 19 luglio 1985 in Val di Fiemme, di cui al decreto-legge 24 settembre 1985, n. 480, convertito, con modificazioni, dalla legge 21 novembre 1985, n. 662 e del 26 luglio 1986 nel comune di Senise;
 
@@ -196,7 +196,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%
 
 34) bevande vinose destinate al consumo familiare dei produttori e ad essere somministrate ai collaboratori delle aziende agricole;
 
-35) prestazioni relative alla composizione e stampa dei periodici, libri, edizioni musicali a stampa, carte geografiche, atti e pubblicazioni della Camera dei deputati e del Senato della Repubblica;
+35) prestazioni relative alla composizione, legatoria e stampa dei giornali quotidiani, libri, periodici, edizioni musicali a stampa, carte geografiche, atti e pubblicazioni della Camera dei deputati e del Senato della Repubblica;
 
 36) canoni di abbonamento alle radiodiffusioni circolari (\*\*); prestazioni di servizi delle radiodiffusioni aventi carattere prevalentemente politico, sindacale, culturale, religioso, sportivo, didattico o ricreativo effettuate ai sensi dell'art. 19, lettere b) e c), della legge 14 aprile 1975, n. 103;
 
