@@ -71,7 +71,7 @@
 - [Art. 62. · Riscossione coattiva e privilegi](art-062.md)
 - [Art. 63. · Collaborazione della guardia di finanza](art-063.md)
 - [Art. 64. · Collaborazione degli uffici doganali e degli uffici tecnici delle imposte di fabbricazione](art-064.md)
-- [Art. 65. · Obblighi dei pubblici ufficiali](art-065.md)
+- [Art. 65.](art-065.md)
 - [Art. 66. · Segreto d'ufficio](art-066.md)
 - [TITOLO QUINTO · IMPORTAZIONI](altro/chp_V.md)
 - [Art. 67. · Importazioni](art-067.md)
