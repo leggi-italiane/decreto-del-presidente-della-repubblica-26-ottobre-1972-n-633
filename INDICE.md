@@ -8,7 +8,7 @@
 - [Art. 3. · Prestazioni di servizi](art-003.md)
 - [Art. 4. · Esercizio di imprese](art-004.md)
 - [Art. 5. · Esercizio di arti e professioni](art-005.md)
-- [Art. 6.](art-006.md)
+- [Art. 6. · Effettuazione delle operazioni.](art-006.md)
 - [Art. 7. · Territorialita' dell'imposta](art-007.md)
 - [Art. 8. · Cessioni all'esportazione.](art-008.md)
 - [Art. 8-bis. · Operazioni assimilate alle cessioni alla esportazione.](art-008-bis.md)
