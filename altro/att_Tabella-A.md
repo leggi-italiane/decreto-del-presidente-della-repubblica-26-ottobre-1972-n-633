@@ -294,7 +294,7 @@ d. 23.03);
 
 85) prodotti di origine minerale e chimico-industriale ed additivi per la nutrizione degli animali.
 
-86) apparecchi di ortopedia (comprese le cinture medico-chirurgiche); oggetti e apparecchi di protesi dentaria, oculistica e simili; apparecchi per facilitare l'audizione ai sordi; oggetti e apparecchi per fratture (docce, stecche e simili) (v.d. 9019);
+86) NUMERO SOPPRESSO DAL D.P.R. 29 GENNAIO 1979, N. 24;
 
 PARTE III
 

@@ -95,7 +95,7 @@
 - [Art. 76. · Istituzione e decorrenza dell'imposta](art-076.md)
 - [Art. 77. · Operazioni dipendenti da rapporti in corso o gia' assoggettate all'imposta generale sull'entrata](art-077.md)
 - [Art. 78. · Applicazione graduale dell'imposta per generi alimentari di prima necessita' e prodotti tessili](art-078.md)
-- [Art. 79. · Applicazione dell'imposta nel settore edilizio](art-079.md)
+- [Art. 79.](art-079.md)
 - [Art. 80. · Operazioni comprese in regimi fiscali sostitutivi](art-080.md)
 - [Art. 81. · Applicazione dell'imposta nell'anno 1973](art-081.md)
 - [Art. 82. · Detrazione dell'imposta generale sull'entrata relativa agli investimenti](art-082.md)
