@@ -62,7 +62,6 @@
 - [Art. 57. · Termine per gli accertamenti](art-057.md)
 - [Art. 59. · Ricorsi](art-059.md)
 - [Art. 60. · Pagamento delle imposte accertate](art-060.md)
-- [Art. 61. · Pagamento delle pene pecuniarie e delle sopratasse](art-061.md)
 - [Art. 62. · Riscossione coattiva e privilegi](art-062.md)
 - [Art. 63. · Collaborazione della guardia di finanza](art-063.md)
 - [Art. 64. · Collaborazione degli uffici doganali e degli uffici tecnici delle imposte di fabbricazione](art-064.md)
