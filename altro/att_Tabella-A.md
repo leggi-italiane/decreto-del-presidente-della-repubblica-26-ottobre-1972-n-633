@@ -194,11 +194,11 @@ ALTRI PRODOTTI
 
 37) melassi destinati all'alimentazione umana od animale (v. d. ex 17.03);
 
-38) prodotti a base di zucchero non contenenti cacao (caramelle, boli di gomma, pastigliaggi, torrone e simili) anche in confezione di carta, cartone, plastica, banda stagnata, alluminio o vetro (v. d. 17.04);
+38) NUMERO SOPPRESSO DAL D.L. 18 MARZO 1976, N. 46, CONVERTITO CON MODIFICAZIONI DALLA L. 10 MAGGIO 1976, N. 249;
 
-39) cacao in polvere non zuccherato (v. d. 18.05);
+39) NUMERO SOPPRESSO DAL D.L. 18 MARZO 1976, N. 46, CONVERTITO CON MODIFICAZIONI DALLA L. 10 MAGGIO 1976, N. 249;
 
-40) cioccolata ed altre preparazioni alimentari contenenti cacao in confezioni di carta, cartone, plastica, banda stagnata, alluminio o vetro (v. d. 18.06);
+40) preparazioni alimentari contenenti cacao in confezioni di carta, cartone, plastica, banda stagnata, alluminio o vetro (ex v.d. 18.06);
 
 41) estratti di malto (v. d. 19.01);
 
@@ -228,7 +228,7 @@ d. 19.08);
 
 53) frutta altrimenti preparate o conservate, anche con aggiunta di zuccheri (v. d. ex 20.06);
 
-54) succhi di frutta (esclusi i mosti di uva) o di ortaggi, non fermentati, senza aggiunta di alcole, anche addizionati di zuccheri; frutta ed agrumi liofilizzati e zuccherati per bibite (v. d. ex 20.07);
+54) NUMERO SOPPRESSO DAL D.L. 18 MARZO 1976, N. 46, CONVERTITO CON MODIFICAZIONI DALLA L. 10 MAGGIO 1976, N. 249;
 
 55) cicoria torrefatta ed altri succedanei torrefatti del caffe' e loro estratti (v. d. 21.01);
 
@@ -242,9 +242,9 @@ d. 19.08);
 
 60) preparazioni alimentari varie (v. d. 21.07);
 
-61) acqua, acque minerali, acque gassose e ghiaccio (v. d. ex 22.01);
+61) acqua (v.d. ex 22.01) ;
 
-62) limonate, acque gassose aromatizzate (compresa le acque minerali aromatizzate) ed altre bevande non alcoliche, esclusi i succhi di frutta e di ortaggi (v. d. 22.02);
+62) NUMERO SOPPRESSO DAL D.L. 18 MARZO 1976, N. 46, CONVERTITO CON MODIFICAZIONI DALLA L. 10 MAGGIO 1976, N. 249;
 
 63) birra (v. d. 22.03);
 
@@ -294,11 +294,13 @@ d. 23.03);
 
 85) prodotti di origine minerale e chimico-industriale ed additivi per la nutrizione degli animali.
 
+86) apparecchi di ortopedia (comprese le cinture medico-chirurgiche); oggetti e apparecchi di protesi dentaria, oculistica e simili; apparecchi per facilitare l'audizione ai sordi; oggetti e apparecchi per fratture (docce, stecche e simili) (v.d. 9019);
+
 PARTE III
 
 SERVIZI
 
-1) Spettacoli, giuochi, esclusi quelli indicati nel secondo comma dell'articolo 10, trattenimenti pubblici;
+1) spettacoli sportivi di cui alla legge 5 dicembre 1975, n. 656, e teatrali elencati al n. 4 della tariffa annessa al decreto del Presidente della Repubblica 26 ottobre 1972, n. 640, ivi compresi gli spettacoli di burattini e marionette ovunque tenuti e le attivita' circensi e dello spettacolo viaggiante;
 
 2) servizi delle radiodiffusioni circolari;
 
@@ -306,7 +308,7 @@ SERVIZI
 
 4) prestazioni rese ai clienti alloggiati nelle aziende alberghiere, escluse quelle classificate di lusso, e nei parchi di campeggio.
 
-(1) L'imposta si applica sulla stessa base imponibile della imposta sugli spettacoli ed e' riscossa con le stesse modalita' previa deduzione dei due terzi del suo ammontare a titolo di applicazione forfettaria della detrazione prevista nell'articolo 19 e con esonero delle imprese degli obblighi di fatturazione, registrazione e dichiarazione, salvo quanto stabilito dall' articolo 25; per il contenzioso si apllica la disciplina stabilita per l'imposta sugli spettacoli. Le singole imprese hanno facolta' di optare per l'applicazione dell'imposta nel modo normale, dandone comunicazione all'ufficio dell'imposta sul valore aggiunto prima dell'inizio dell'anno solare. L'opzione e' vincolante per un triennio.
+NOTA SOPPRESSA DAL D.L. 18 MARZO 1976, N. 46, CONVERTITO CON MODIFICAZIONI DALLA L. 10 MAGGIO 1976, N. 249.
 
 (2) L'imposta con l'aliquota ridotta si applica esclusivamente per i canoni di abbonamento alle radiodiffusioni circolari, in luogo dell'imposta generale sull'entrata e sulla medesima base imponibile, a norma degli articoli 22 e 24. I canoni di abbonamento sono riscossi dall'ente concessionario, o per suo conto, ferme restando per quanto concerne le sanzioni e la riscossione coattiva, le disposizioni degli articoli 19 e seguenti del regio decreto-legge 21 febbraio 1938, n. 246, convertito nella legge 4 giugno 1938, n. 880 e successive modificazioni.
 
