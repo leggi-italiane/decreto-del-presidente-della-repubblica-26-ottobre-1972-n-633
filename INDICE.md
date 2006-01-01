@@ -49,7 +49,7 @@
 - [Art. 38. · Esecuzione dei versamenti e dei rimborsi](art-038.md)
 - [Art. 38-bis. · Esecuzione dei rimborsi.](art-038-bis.md)
 - [Art. 38-ter. · Esecuzione dei rimborsi a soggetti non residenti.](art-038-ter.md)
-- [Art. 38-quater. · (Sgravio dell'imposta per i soggetti domiciliati e residenti fuori della Comunita' europea).](art-038-quater.md)
+- [Art. 38-quater. · Sgravio dell'imposta per i soggetti domiciliati e residenti fuori della Comunita' europea).](art-038-quater.md)
 - [Art. 39. · Tenuta e conservazione dei registri e dei documenti](art-039.md)
 - [Art. 40. · Ufficio competente](art-040.md)
 - [TITOLO TERZO · SANZIONI](altro/chp_III.md)
