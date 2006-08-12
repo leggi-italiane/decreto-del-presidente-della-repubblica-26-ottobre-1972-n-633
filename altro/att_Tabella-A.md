@@ -482,9 +482,9 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 123) Spettacoli teatrali di qualsiasi tipo, compresi opere liriche, balletto, prosa, operetta, commedia musicale, rivista; concerti vocali e strumentali; attivita' circensi e dello spettacolo viaggiante, spettacoli di burattini e marionette ovunque tenuti;
 
-123-bis) servizi telefonici resi attraverso posti telefonici pubblici e telefoni a disposizione del pubblico;
+123-bis) NUMERO SOPPRESSO DAL D.L. 4 LUGLIO 2006, N. 223, CONVERTITO CON MODIFICAZIONI DALLA L. 4 AGOSTO 2006, N. 248;
 
-123-ter) canoni di abbonamento alle radiodiffusioni circolari trasmesse in forma codificata, nonche' alla diffusione radiotelevisiva con accesso condizionato effettuata in forma digitale a mezzo di reti via cavo o via satellite ivi comprese le trasmissioni televisive punto-punto , con esclusione dei corrispettivi dovuti per la ricezione di programmi di contenuto pornografico;
+123-ter) canoni di abbonamento alle radiodiffusioni circolari trasmesse in forma codificata, nonche' alla diffusione radiotelevisiva con accesso condizionato effettuata in forma digitale a mezzo di reti via cavo o via satellite ivi comprese le trasmissioni televisive punto-punto, con esclusione dei corrispettivi dovuti per la ricezione di programmi di contenuto pornografico;
 
 124) NUMERO SOPPRESSO DAL D.L. 30 DICEMBRE 1993, N. 557, CONVERTITO CON MODIFICAZIONI DALLA L. 26 FEBBRAIO 1994, N. 133;
 
@@ -496,7 +496,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 127-bis) somministrazione di gas metano usato come combustibile per usi domestici di cottura cibi e per produzione di acqua calda di cui alla tariffa T 1, prevista dal provvedimento del Comitato interministeriale dei prezzi (CIP) n. 37 del 26 giugno 1986; somministrazione, tramite reti di distribuzione, di gas di petrolio liquefatti per usi domestici di cottura cibi e per produzione di acqua calda; gas di petroli liquefatti contenuti o destinati ad essere immessi in bombole da 10 a 20 kg in qualsiasi fase della commercializzazione;
 
-127-ter) locazioni di immobili di civile abitazione effettuate dalle imprese che li hanno costruiti per la vendita;
+127-ter) NUMERO SOPPRESSO DAL D.L. 4 LUGLIO 2006, N. 223, CONVERTITO CON MODIFICAZIONI DALLA L. 4 AGOSTO 2006, N. 248;
 
 127-quater) prestazioni di allacciamento alle reti di teleriscaldamento realizzate in conformita' alla vigente normativa in materia di risparmio energetico;
 
