@@ -478,7 +478,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 121) somministrazioni di alimenti e bevande; prestazioni di servizi dipendenti da contratti di appalto aventi ad oggetto forniture o somministrazioni di alimenti e bevande;
 
-122) prestazioni di servizi relativi alla fornitura e distribuzione di calore-energia per uso domestico;
+122) prestazioni di servizi e forniture di apparecchiature e materiali relativi alla fornitura di energia termica per uso domestico attraverso reti pubbliche di teleriscaldamento o nell'ambito del contratto servizio energia, come definito nel decreto interministeriale di cui all'articolo 11, comma 1, del regolamento di cui al decreto del Presidente della Repubblica 26 agosto 1993, n. 412, e successive modificazioni; sono incluse le forniture di energia prodotta da fonti rinnovabili o da impianti di cogenerazione ad alto rendimento; alle forniture di energia da altre fonti, sotto qualsiasi forma, si applica l'aliquota ordinaria;
 
 123) Spettacoli teatrali di qualsiasi tipo, compresi opere liriche, balletto, prosa, operetta, commedia musicale, rivista; concerti vocali e strumentali; attivita' circensi e dello spettacolo viaggiante, spettacoli di burattini e marionette ovunque tenuti;
 
@@ -520,7 +520,9 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 127-quinquiesdecies) fabbricati o porzioni di fabbricati sui quali sono stati eseguiti interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo, ceduti dalle imprese che hanno effettuato gli interventi;
 
-127-sexiesdecies) prestazioni di gestione, stoccaggio e deposito temporaneo, previste dall'articolo 6, comma 1, lettere d), l) e m), del decreto legislativo 5 febbraio 1997, n. 22, di rifiuti urbani di cui all'articolo 7, comma 2, e di rifiuti speciali di cui all'articolo 7, comma 3, lettera g), del medesimo decreto, nonche' prestazioni di gestione di impianti di fognatura e depurazione; (90) 127-septiesdecies) oggetti d'arte, di antiquariato, da collezione, importati; oggetti d'arte di cui alla lettera a) della tabella allegata al decreto-legge 23 febbraio 1995, n. 41, convertito, con modificazioni, dalla legge 22 marzo 1995, n. 85, ceduti dagli autori, dai loro eredi o legatari.
+127-sexiesdecies) prestazioni di gestione, stoccaggio e deposito temporaneo, previste dall'articolo 6, comma 1, lettere d), l) e m), del decreto legislativo 5 febbraio 1997, n. 22, di rifiuti urbani di cui all'articolo 7, comma 2, e di rifiuti speciali di cui all'articolo 7, comma 3, lettera g), del medesimo decreto, nonche' prestazioni di gestione di impianti di fognatura e depurazione; (90) 127-septiesdecies) oggetti d'arte, di antiquariato, da collezione, importati; oggetti d'arte di cui alla lettera a) della tabella allegata al decreto-legge 23 febbraio 1995, n. 41, convertito, con modificazioni, dalla legge 22 marzo 1995, n. 85, ceduti dagli autori, dai loro eredi o legatari;
+
+127-duodevicies) locazioni di immobili di civile abitazione effettuate in esecuzione di programmi di edilizia abitativa convenzionata dalle imprese che li hanno costruiti o che hanno realizzato sugli stessi interventi di cui all'articolo 31, primo comma, lettere c), d) ed e), della legge 5 agosto 1978, n. 457.
 
 Visto, il Ministro delle finanze
 
