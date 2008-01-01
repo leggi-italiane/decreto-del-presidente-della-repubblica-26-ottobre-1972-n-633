@@ -38,7 +38,6 @@
 - [Art. 27. · Liquidazioni e versamenti mensili](art-027.md)
 - [Art. 30. · Versamento di conguaglio e rimborso dell'eccedenza](art-030.md)
 - [art. 32](art-032.md)
-- [Art. 32-bis. · (Contribuenti minimi in franchigia).](art-032-bis.md)
 - [Art. 33.](art-033.md)
 - [Art. 34. · (Regime speciale per i produttori agricoli).](art-034.md)
 - [Art. 34-bis. · (Attivita' agricole connesse)](art-034-bis.md)

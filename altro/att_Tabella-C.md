@@ -6,9 +6,9 @@ SPETTACOLI ED ALTRE ATTIVITA'
 
 2) spettacoli sportivi, di ogni genere, ovunque si svolgono;
 
-3) esecuzioni musicali di qualsiasi genere esclusi i concerti vocali e strumentali, anche se effettuate in discoteche e sale da ballo qualora l'esecuzione di musica dal vivo sia di durata pari o superiore al 50 per cento dell'orario complessivo di apertura al pubblico dell'esercizio, escluse quelle effettuate a mezzo elettrogrammofoni a gettone o a moneta o di apparecchiature similari a gettoni o a moneta; lezioni di ballo collettive; corsi mascherati e in costume, rievocazioni storiche, giostre e manifestazioni similari;
+3) esecuzioni musicali di qualsiasi genere esclusi i concerti vocali e strumentali, anche se effettuate in discoteche e sale da ballo qualora l'esecuzione di musica dal vivo sia di durata pari o superiore al 50 per cento dell'orario complessivo di apertura al pubblico dell'esercizio, escluse quelle effettuate a mezzo elettrogrammofoni a gettone o a moneta o di apparecchiature similari a gettoni o a moneta; lezioni di ballo collettive; ..., rievocazioni storiche, giostre e manifestazioni similari;
 
-4) spettacoli teatrali di qualsiasi tipo, compresi balletto, opere liriche, prosa, operetta, commedia musicale, rivista; concerti vocali e strumentali, attivita' circensi e dello spettacolo viaggiante, spettacoli di burattini e marionette ovunque tenuti;
+4) spettacoli teatrali di qualsiasi tipo, compresi balletto, opere liriche, prosa, operetta, commedia musicale, rivista; concerti vocali e strumentali, attivita' circensi e dello spettacolo viaggiante, spettacoli di burattini, marionette e maschere, compresi corsi mascherati e in costume, ovunque tenuti;
 
 5) mostre e fiere campionarie; esposizioni scientifiche, artistiche e industriali, rassegne cinematografiche riconosciute con decreto del Ministro delle finanze ed altre manifestazioni similari.
 
