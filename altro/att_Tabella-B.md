@@ -1,8 +1,6 @@
 ## TABELLA B
 
-TABELLA B
-
-Prodotti soggetti all'aliquota del 38 per cento:
+Prodotti soggetti a specifiche discipline
 
 a) lavori in platino, esclusi quelli per uso industriale, sanitario e di laboratorio; prodotti con parti o guarnizioni di platino, costituenti elemento prevalente del prezzo;
 
