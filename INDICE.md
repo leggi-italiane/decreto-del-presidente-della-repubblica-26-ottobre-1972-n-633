@@ -51,6 +51,7 @@
 - [Art. 35. · Disposizione regolamentare concernente le dichiarazioni di inizio, variazione e cessazione attivita).](art-035.md)
 - [Art. 35-bis. · Eredi del contribuente.](art-035-bis.md)
 - [Art. 35-ter. · Identificazione ai fini I.V.A. ed obblighi contabili del soggetto non residente).](art-035-ter.md)
+- [art. 35-quater](art-035-quater.md)
 - [Art. 36. · Esercizio di piu' attivita'](art-036.md)
 - [Art. 36-bis. · Dispensa da adempimenti per le operazioni esenti.](art-036-bis.md)
 - [Art. 38. · Esecuzione dei versamenti e dei rimborsi](art-038.md)
