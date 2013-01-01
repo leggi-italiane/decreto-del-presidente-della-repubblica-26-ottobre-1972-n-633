@@ -212,7 +212,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 41) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
-41-bis prestazioni socio-sanitarie, educative, comprese quelle di assistenza domiciliare o ambulatoriale o in comunita' e simili o ovunque rese, in favore degli anziani ed inabili adulti, di tossicodipendenti e malati di AIDS, degli handicappati psicofisici, dei minori, anche coinvolti in situazioni di disadattamento e di devianza, rese da cooperative e loro consorzi, sia direttamente che in esecuzione di contratti di appalto e di convenzioni in generale;
+41-bis NUMERO ABROGATO DALLA L. 24 DICEMBRE 2012, N. 228;
 
 41-ter. Prestazioni di servizi dipendenti da contratti di appalto aventi ad oggetto la realizzazione delle opere direttamente finalizzate al superamento o alla eliminazione delle barriere architettoniche;
 
@@ -522,7 +522,9 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 127-sexiesdecies) prestazioni di gestione, stoccaggio e deposito temporaneo, previste dall'articolo 6, comma 1, lettere d), l) e m), del decreto legislativo 5 febbraio 1997, n. 22, di rifiuti urbani di cui all'articolo 7, comma 2, e di rifiuti speciali di cui all'articolo 7, comma 3, lettera g), del medesimo decreto, nonche' prestazioni di gestione di impianti di fognatura e depurazione; (90) 127-septiesdecies) oggetti d'arte, di antiquariato, da collezione, importati; oggetti d'arte di cui alla lettera a) della tabella allegata al decreto-legge 23 febbraio 1995, n. 41, convertito, con modificazioni, dalla legge 22 marzo 1995, n. 85, ceduti dagli autori, dai loro eredi o legatari.
 
-127-duodevicies) locazioni di fabbricati abitativi effettuate dalle imprese costruttrici degli stessi o dalle imprese che vi hanno eseguito gli interventi di cui all'articolo 3, comma 1, lettere c), d) ed f), del Testo Unico dell'edilizia di cui al decreto del Presidente della Repubblica 6 giugno 2001, n. 380, e locazioni di fabbricati abitativi destinati ad alloggi sociali come definiti dal decreto del Ministro delle infrastrutture 22 aprile 2008, pubblicato nella Gazzetta Ufficiale n. 146 del 24 giugno 2008.
+127-duodevicies) locazioni di fabbricati abitativi effettuate dalle imprese costruttrici degli stessi o dalle imprese che vi hanno eseguito gli interventi di cui all'articolo 3, comma 1, lettere c), d) ed f), del Testo Unico dell'edilizia di cui al decreto del Presidente della Repubblica 6 giugno 2001, n. 380, e locazioni di fabbricati abitativi destinati ad alloggi sociali come definiti dal decreto del Ministro delle infrastrutture 22 aprile 2008, pubblicato nella Gazzetta Ufficiale n. 146 del 24 giugno 2008;
+
+127-undevicies) le prestazioni di cui ai numeri 18), 19), 20), 21) e 27-ter) dell'articolo 10, primo comma, rese in favore dei soggetti indicati nello stesso numero 27-ter) da cooperative sociali e loro consorzi in esecuzione di contratti di appalto e di convenzioni in generale.
 
 Visto, il Ministro delle finanze
 

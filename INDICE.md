@@ -36,6 +36,7 @@
 - [Art. 20. · Volume d'affari](art-020.md)
 - [TITOLO SECONDO · OBBLIGHI DEI CONTRIBUENTI](altro/chp_II.md)
 - [Art. 21. · (Fatturazione delle operazioni)](art-021.md)
+- [Art. 21-bis. · (Fattura semplificata).](art-021-bis.md)
 - [Art. 22. · Commercio al minuto e attivita' assimilate](art-022.md)
 - [Art. 23. · Registrazione delle fatture](art-023.md)
 - [Art. 24. · Registrazione dei corrispettivi](art-024.md)
