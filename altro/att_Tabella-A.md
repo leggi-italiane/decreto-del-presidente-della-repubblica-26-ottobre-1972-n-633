@@ -204,7 +204,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 37) somministrazioni di alimenti e bevande effettuate nelle mense aziendali ed interaziendali, nelle mense delle scuole di ogni ordine e grado, nonche' nelle mense per indigenti anche se le somministrazioni sono eseguite sulla base di contratti di appalto o di apposite convenzioni;
 
-38) somministrazioni di alimenti e bevande effettuate mediante distributori automatici collocati in stabilimenti, ospedali, case di cura, uffici, scuole, caserme e altri edifici destinati a collettivita';
+38) NUMERO ABROGATO DAL D.L. 4 GIUGNO 2013, N. 63, CONVERTITO CON MODIFICAZIONI DALLA L. 3 AGOSTO 2013, N. 90;
 
 39) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione dei fabbricati di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni, effettuate nei confronti di soggetti che svolgono l'attivita' di costruzione di immobili per la successiva vendita ,ivi comprese le cooperative edilizie e loro consorzi, anche se a proprieta' indivisa, o di soggetti per i quali ricorrono le condizioni richiamate nel numero 21), nonche' alla realizzazione delle costruzioni rurali di cui al numero 21-bis);
 
@@ -476,7 +476,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 120) prestazioni rese ai clienti alloggiati nelle strutture ricettive di cui all'articolo 6 della legge 17 maggio 1983, n. 217, e successive modificazioni nonche' prestazioni di maggiore comfort alberghiere rese a persone ricoverate in istituti sanitari;
 
-121) somministrazioni di alimenti e bevande; prestazioni di servizi dipendenti da contratti di appalto aventi ad oggetto forniture o somministrazioni di alimenti e bevande;
+121) somministrazioni di alimenti e bevande, effettuate anche mediante distributori automatici; prestazioni di servizi dipendenti da contratti di appalto aventi ad oggetto forniture o somministrazioni di alimenti e bevande;
 
 122) prestazioni di servizi e forniture di apparecchiature e materiali relativi alla fornitura di energia termica per uso domestico attraverso reti pubbliche di teleriscaldamento o nell'ambito del contratto servizio energia, come definito nel decreto interministeriale di cui all'articolo 11, comma 1, del regolamento di cui al decreto del Presidente della Repubblica 26 agosto 1993, n. 412, e successive modificazioni; sono incluse le forniture di energia prodotta da fonti rinnovabili o da impianti di cogenerazione ad alto rendimento; alle forniture di energia da altre fonti, sotto qualsiasi forma, si applica l'aliquota ordinaria;
 
@@ -516,7 +516,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 127-duodecies) prestazioni di servizi aventi ad oggetto la realizzazione di interventi di manutenzione straordinaria di cui all'articolo 31, primo comma, lettera b), della legge 5 agosto 1978, n. 457, agli edifici di edilizia residenziale pubblica;
 
-127-terdecies) beni, escluse le materie prime e semilavorate, forniti per la realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo;(69) 127-quaterdicies) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione di case di abitazione di cui al numero 127-undecies) e alla realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo;
+127-terdecies) beni, escluse le materie prime e semilavorate, forniti per la realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo; (69) 127-quaterdicies) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione di case di abitazione di cui al numero 127-undecies) e alla realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo;
 
 127-quinquiesdecies) fabbricati o porzioni di fabbricati sui quali sono stati eseguiti interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo, ceduti dalle imprese che hanno effettuato gli interventi;
 

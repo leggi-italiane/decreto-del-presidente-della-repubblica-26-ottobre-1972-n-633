@@ -1,4 +1,4 @@
-## Art. 74-ter. · (Disposizioni per le agenzie di viaggio e turismo).
+## Art. 74-ter. · (Disposizioni per le agenzie di viaggio e turismo)
 
 1. Le operazioni effettuate dalle agenzie di viaggio e di turismo per la organizzazione di pacchetti turistici costituiti, ai sensi dell'articolo 2 del decreto legislativo 17 marzo 1995, n. 111, da viaggi, vacanze, circuiti tutto compreso e connessi servizi, verso il pagamento di un corrispettivo globale sono considerate come una prestazione di servizi unica. Le disposizioni del presente articolo si applicano anche qualora le suddette prestazioni siano rese dalle agenzie di viaggio e turismo tramite mandatari; le stesse disposizioni non si applicano alle agenzie di viaggio e turismo che agiscono in nome e per conto dei clienti.
 

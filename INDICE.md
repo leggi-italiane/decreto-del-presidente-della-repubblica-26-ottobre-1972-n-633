@@ -94,7 +94,7 @@
 - [Art. 73-bis. · Disposizioni per la identificazione di determinati prodotti.](art-073-bis.md)
 - [Art. 74. · Disposizioni relative a particolari settori](art-074.md)
 - [Art. 74-bis. · Disposizioni per il fallimento e la liquidazione coatta amministrativa.](art-074-bis.md)
-- [Art. 74-ter. · (Disposizioni per le agenzie di viaggio e turismo).](art-074-ter.md)
+- [Art. 74-ter. · (Disposizioni per le agenzie di viaggio e turismo)](art-074-ter.md)
 - [Art. 74-quater.](art-074-quater.md)
 - [art. 74-quinquies](art-074-quinquies.md)
 - [Art. 75. · Norme applicabili](art-075.md)
