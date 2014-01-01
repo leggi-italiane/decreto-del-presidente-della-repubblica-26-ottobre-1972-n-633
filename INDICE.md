@@ -27,6 +27,7 @@
 - [Art. 15. · Esclusioni dal computo della base imponibile](art-015.md)
 - [Art. 16. · Aliquote dell'imposta](art-016.md)
 - [Art. 17. · Soggetti passivi.](art-017.md)
+- [Art. 17-bis. · (Acquisto di pubblicita' on line)](art-017-bis.md)
 - [Art. 18. · Rivalsa](art-018.md)
 - [Art. 19. · (Detrazione)](art-019.md)
 - [Art. 19-bis. · (Percentuale di detrazione).](art-019-bis.md)
