@@ -10,12 +10,12 @@ c) l'imposta relativa all'acquisto o all'importazione di veicoli stradali a moto
 
 d) l'imposta relativa all'acquisto o all'importazione di carburanti e lubrificanti destinati ad aeromobili, natanti da diporto e veicoli stradali a motore, nonche' alle prestazioni di cui al terzo comma dell'articolo 16 e alle prestazioni di custodia, manutenzione, riparazione e impiego, compreso il transito stradale, dei beni stessi, e' ammessa in detrazione nella stessa misura in cui e' ammessa in detrazione l'imposta relativa all'acquisto o all'importazione di detti aeromobili, natanti e veicoli stradali a motore;
 
-e) salvo che formino oggetto dell'attivita' propria dell'impresa, non e' ammessa in detrazione l'imposta relativa ..., a prestazioni di trasporto di persone;
+e) salvo che formino oggetto dell'attivita' propria dell'impresa, non e' ammessa in detrazione l'imposta relativa, a prestazioni di trasporto di persone;
 
 f) non e' ammessa in detrazione l'imposta relativa all'acquisto o all'importazione di alimenti e bevande ad eccezione di quelli che formano oggetto dell'attivita' propria dell'impresa o di somministrazione in mense scolastiche, aziendali o interaziendali o mediante distributori automatici collocati nei locali dell'impresa;
 
 g) LETTERA ABROGATA DALLA L. 24 DICEMBRE 2007, N. 244;
 
-h) non e' ammessa in detrazione l'imposta relativa alle spese di rappresentanza, come definite ai fini delle imposte sul reddito,tranne quelle sostenute per l'acquisto di beni di costo unitario non superiore a lire cinquantamila;
+h) non e' ammessa in detrazione l'imposta relativa alle spese di rappresentanza, come definite ai fini delle imposte sul reddito,tranne quelle sostenute per l'acquisto di beni di costo unitario non superiore ad euro cinquanta;
 
 i) non e' ammessa in detrazione l'imposta relativa all'acquisto di fabbricati, o di porzione di fabbricato, a destinazione abitativa ne' quella relativa alla locazione o alla manutenzione, recupero o gestione degli stessi, salvo che per le imprese che hanno per oggetto esclusivo o principale dell'attivita' esercitata la costruzione dei predetti fabbricati o delle predette porzioni. La disposizione non si applica per i soggetti che esercitano attivita' che danno luogo ad operazioni esenti di cui al numero 8) dell'articolo 10 che comportano la riduzione della percentuale di detrazione a norma dell'articolo 19, comma 5, e dell'articolo 19-bis.

@@ -57,7 +57,7 @@
 - [Art. 36. · Esercizio di piu' attivita'](art-036.md)
 - [Art. 36-bis. · Dispensa da adempimenti per le operazioni esenti.](art-036-bis.md)
 - [Art. 38. · Esecuzione dei versamenti e dei rimborsi](art-038.md)
-- [Art. 38-bis. · Esecuzione dei rimborsi.](art-038-bis.md)
+- [Art. 38-bis. · (Esecuzione dei rimborsi).](art-038-bis.md)
 - [Art. 38-bis.1. · (Rimborso dell'imposta assolta in altri Stati membri della Comunita').](art-038-bis.1.md)
 - [Art. 38-bis.2. · (Esecuzione dei rimborsi a soggetti non residenti stabiliti in un altro Stato membro della Comunita').](art-038-bis.2.md)
 - [Art. 38-ter. · (Esecuzione dei rimborsi a soggetti non residenti stabiliti in Stati non appartenenti alla Comunita').](art-038-ter.md)
