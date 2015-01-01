@@ -430,7 +430,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 97) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
-98) legna da ardere in tondelli, ceppi, ramaglie o fascine; cascami di legno, compresa la segatura (v.d. 44.01);
+98) legna da ardere in tondelli, ceppi, ramaglie o fascine; cascami di legno, compresa la segatura , esclusi i pellet(v.d. 44.01);
 
 99) NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202;
 
