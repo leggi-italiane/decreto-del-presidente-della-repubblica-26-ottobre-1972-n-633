@@ -2,6 +2,8 @@
 
 1. La disposizione del primo comma dell'articolo 38-bis2 si applica, a condizione di reciprocita', anche ai soggetti esercenti un'attivita' d'impresa, arte o professione, stabiliti in Stati non appartenenti alla Comunita', limitatamente all'imposta relativa agli acquisti e importazioni di beni mobili e servizi inerenti alla loro attivita'.
 
+1-bis. I rimborsi di cui al comma 1 sono concessi a soggetti domiciliati o residenti fuori dell'Unione europea, e che abbiano aderito al regime speciale di cui agli articoli 74-quinquies e seguenti, anche in assenza della condizione di reciprocita' ed ancorche' abbiano effettuato nel territorio dello Stato prestazioni di servizi di telecomunicazione, teleradiodiffusione ed elettronici.
+
 2. Ai rimborsi previsti nel comma 1 provvede il competente ufficio dell'Agenzia delle entrate entro sei mesi dalla ricezione della richiesta di rimborso ovvero, in caso di richiesta di informazioni aggiuntive, entro otto mesi dalla medesima. In caso di diniego del rimborso, l'ufficio emana, entro lo stesso termine, apposito provvedimento motivato avverso il quale e' ammesso ricorso secondo le disposizioni relative al contenzioso tributario.
 
 3. Sulle somme rimborsate si applicano gli interessi nella misura prevista al primo comma dell'articolo 38-bis con decorrenza dal giorno successivo a quello di scadenza del termine di cui al comma 2.
