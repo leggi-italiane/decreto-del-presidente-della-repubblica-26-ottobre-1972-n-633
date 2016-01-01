@@ -212,7 +212,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 41) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
-41-bis NUMERO ABROGATO DALLA L. 24 DICEMBRE 2012, N. 228;
+41-bis LA L. 28 DICEMBRE 2015, N. 208 HA CONFERMATO L'ABROGAZIONE DEL PRESENTE ARTICOLO;
 
 41-ter. Prestazioni di servizi dipendenti da contratti di appalto aventi ad oggetto la realizzazione delle opere direttamente finalizzate al superamento o alla eliminazione delle barriere architettoniche;
 
@@ -227,6 +227,12 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 (\*\*) L'imposta con l'aliquota ridotta si applica esclusivamente per i canoni di abbonamento alle radiodiffusioni circolari e sulla base imponibile costituita dalla quota spettante, ai sensi delle vigenti disposizioni, all'ente concessionario del servizio; si applicano le disposizioni di cui agli articoli 22 e 24.
 
 I canoni di abbonamento sono riscossi dall'ente concessionario, o per suo conto, ferme restando, per quanto concerne le sanzioni e la riscossione coattiva, le disposizioni degli articoli 19 e seguenti del regio decreto-legge 21 febbraio 1938, n. 246, convertito nella legge 4 giugno 1938, n. 880, e successive modi Reazioni.
+
+Parte II-bis
+
+BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 5 PER CENTO
+
+1) Le prestazioni di cui ai numeri 18), 19), 20), 21) e 27-ter) dell'articolo 10, primo comma, rese in favore dei soggetti indicati nello stesso numero 27-ter) da cooperative sociali e loro consorzi.
 
 PARTE III
 
@@ -430,7 +436,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 97) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
-98) legna da ardere in tondelli, ceppi, ramaglie o fascine; cascami di legno, compresa la segatura , esclusi i pellet(v.d. 44.01);
+98) legna da ardere in tondelli, ceppi, ramaglie o fascine; cascami di legno, compresa la segatura, esclusi i pellet (v.d. 44.01);
 
 99) NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202;
 
@@ -516,7 +522,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 127-duodecies) prestazioni di servizi aventi ad oggetto la realizzazione di interventi di manutenzione straordinaria di cui all'articolo 31, primo comma, lettera b), della legge 5 agosto 1978, n. 457, agli edifici di edilizia residenziale pubblica;
 
-127-terdecies) beni, escluse le materie prime e semilavorate, forniti per la realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo;(69) 127-quaterdicies) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione di case di abitazione di cui al numero 127-undecies) e alla realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo;
+127-terdecies) beni, escluse le materie prime e semilavorate, forniti per la realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo; (69) 127-quaterdicies) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione di case di abitazione di cui al numero 127-undecies) e alla realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo;
 
 127-quinquiesdecies) fabbricati o porzioni di fabbricati sui quali sono stati eseguiti interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo, ceduti dalle imprese che hanno effettuato gli interventi;
 
