@@ -26,7 +26,7 @@
 - [Art. 14. · (Determinazione del valore normale)](art-014.md)
 - [Art. 15. · Esclusioni dal computo della base imponibile](art-015.md)
 - [Art. 16. · Aliquote dell'imposta](art-016.md)
-- [Art. 17. · Soggetti passivi.](art-017.md)
+- [Art. 17.](art-017.md)
 - [Art. 17-bis. · (Acquisto di pubblicita' on line)](art-017-bis.md)
 - [Art. 17-ter. · (Operazioni effettuate nei confronti di enti pubblici).](art-017-ter.md)
 - [Art. 18. · Rivalsa](art-018.md)
