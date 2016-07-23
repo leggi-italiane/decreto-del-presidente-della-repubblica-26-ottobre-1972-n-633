@@ -144,13 +144,15 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 8) frutta commestibili, fresche o secche o temporaneamente conservate; frutta, anche cotte, congelate o surgelate senza aggiunta di zuccheri (v.d. da 08.01 a 08.03 - ex 08.04 - da 08.05 a 08.12);
 
-9) frumento, compreso quello segalato, segala; granturco; riso; risone; orzo, avena, grano saraceno, miglio, scagliola, sorgo ed altri cereali minori destinati ad uso zootecnico (v.d. 10.01 - 10.02 - ex 10.03 - ex 10.04 10.05 - ex 10.06 - ex 10.07, ex 21.07.02);(77) 10) farine e semole di frumento, granturco e segala; farine di orzo; farine di avena, farine di riso e di altri cereali minori destinate ad uso zootecnico (v.d. ex 11.01 - ex 11.02);
+9) frumento, compreso quello segalato, segala; granturco; riso; risone; orzo, avena, grano saraceno, miglio, scagliola, sorgo ed altri cereali minori destinati ad uso zootecnico (v.d. 10.01 - 10.02 - ex 10.03 - ex 10.04 10.05 - ex 10.06 - ex 10.07 ...) ;
+
+10) farine e semole di frumento, granturco e segala; farine di orzo; farine di avena, farine di riso e di altri cereali minori destinate ad uso zootecnico (v.d. ex 11.01 - ex 11.02);
 
 11) frumento, granturco e segala, spezzati; riso, orzo, avena ed altri cereali minori, spezzati, destinati ad uso zootecnico (v.d. ex 10.06 - ex 11.02);
 
 12) semi e frutti oleosi destinati alla disoleazione, esclusi quelli di lino e di ricino e quelli frantumati (v.d. ex 12.01);
 
-12-bis) basilico, rosmarino e salvia, freschi, destinati all'alimentazione (v.d. ex 12.07);
+12-bis) NUMERO ABROGATO DALLA L. 7 LUGLIO 2016, N. 122;
 
 13) olio d'oliva; oli vegetali destinati all'alimentazione umana od animale, compresi quelli greggi destinati direttamente alla raffinazione per uso alimentare (v.d. ex 15.07);
 
@@ -234,6 +236,8 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 5 PER CENTO
 
 1) Le prestazioni di cui ai numeri 18), 19), 20), 21) e 27-ter) dell'articolo 10, primo comma, rese in favore dei soggetti indicati nello stesso numero 27-ter) da cooperative sociali e loro consorzi.
 
+1-bis) basilico, rosmarino e salvia, freschi, origano a rametti o sgranato, destinati all'alimentazione; piante allo stato vegetativo di basilico, rosmarino e salvia (v. d. ex 12.07)
+
 PARTE III
 
 BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
@@ -280,7 +284,9 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 20) bulbi, tuberi, radici tuberose, zampe e rizomi, allo stato di riposo vegetativo, in vegetazione o fioriti, altre piante e radici vive, comprese le talee e le marze, fiori e boccioli di fiori recisi, per mazzi o per ornamenti, freschi, fogliami, foglie, rami ed altre parti di piante, erbe, muschi e licheni, per mazzi o per ornamenti, freschi (v.d. ex 06.01 - 06.02. ex 06.03 - 06.04);
 
-21) ortaggi e piante mangerecce, esclusi i tartufi, disseccati, disidratati o evaporati macinati o polverizzati, ma non altrimenti preparati; radici di manioca, d'arrow-root e di salep, topinambur, patate dolci ed altre simili radici e tuberi ad alto tenore di amido o d'inulina, anche secchi o tagliati in pezzi; midollo della palma a sago (v.d. ex 07.04 - 07.06);
+20-bis) tartufi freschi, refrigerati o presentati immersi in acqua salata, solforata o addizionata di altre sostanze atte ad assicurarne temporaneamente la conservazione, ma non specialmente preparati per il consumo immediato;
+
+21) ortaggi e piante mangerecce ... disseccati, disidratati o evaporati macinati o polverizzati, ma non altrimenti preparati; radici di manioca, d'arrow-root e di salep, topinambur, patate dolci ed altre simili radici e tuberi ad alto tenore di amido o d'inulina, anche secchi o tagliati in pezzi; midollo della palma a sago (v.d. ex 07.04 - 07.06);
 
 22) uva da vino (v.d. ex 08.04);
 
@@ -316,7 +322,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 38) coni di luppolo (v.d. ex 12.06);
 
-38-bis) piante allo stato vegetativo, di basilico, rosmarino e salvia (v.d. ex 12.07);
+38-bis) NUMERO ABROGATO DALLA L. 7 LUGLIO 2016, N. 122;
 
 39) NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202;
 
@@ -380,7 +386,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 69) ortaggi, piante mangerecce e frutta, preparati o conservati nell'aceto o nell'acido acetico, con o senza sale, spezie, mostarda o zuccheri (v.d. 20.01);
 
-70) ortaggi e piante mangerecce (esclusi i tartufi) preparati o conservati senza aceto o acido acetico (v.d. ex 20.02);
+70) ortaggi e piante mangerecce ... preparati o conservati senza aceto o acido acetico (v.d. ex 20.02);
 
 71) frutta congelate, con aggiunta di zuccheri (v.d. 20.03);
 
@@ -522,7 +528,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 127-duodecies) prestazioni di servizi aventi ad oggetto la realizzazione di interventi di manutenzione straordinaria di cui all'articolo 31, primo comma, lettera b), della legge 5 agosto 1978, n. 457, agli edifici di edilizia residenziale pubblica;
 
-127-terdecies) beni, escluse le materie prime e semilavorate, forniti per la realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo; (69) 127-quaterdicies) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione di case di abitazione di cui al numero 127-undecies) e alla realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo;
+127-terdecies) beni, escluse le materie prime e semilavorate, forniti per la realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo;(69) 127-quaterdicies) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione di case di abitazione di cui al numero 127-undecies) e alla realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo;
 
 127-quinquiesdecies) fabbricati o porzioni di fabbricati sui quali sono stati eseguiti interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo, ceduti dalle imprese che hanno effettuato gli interventi;
 
