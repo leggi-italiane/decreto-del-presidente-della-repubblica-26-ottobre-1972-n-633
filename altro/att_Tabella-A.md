@@ -144,7 +144,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 8) frutta commestibili, fresche o secche o temporaneamente conservate; frutta, anche cotte, congelate o surgelate senza aggiunta di zuccheri (v.d. da 08.01 a 08.03 - ex 08.04 - da 08.05 a 08.12);
 
-9) frumento, compreso quello segalato, segala; granturco; riso; risone; orzo, avena, grano saraceno, miglio, scagliola, sorgo ed altri cereali minori destinati ad uso zootecnico (v.d. 10.01 - 10.02 - ex 10.03 - ex 10.04 10.05 - ex 10.06 - ex 10.07 ...) ;
+9) frumento, compreso quello segalato, segala; granturco; riso; risone; orzo, avena, grano saraceno, miglio, scagliola, sorgo ed altri cereali minori destinati ad uso zootecnico (v.d. 10.01 - 10.02 - ex 10.03 - ex 10.04 10.05 - ex 10.06 - ex 10.07;
 
 10) farine e semole di frumento, granturco e segala; farine di orzo; farine di avena, farine di riso e di altri cereali minori destinate ad uso zootecnico (v.d. ex 11.01 - ex 11.02);
 
@@ -234,9 +234,11 @@ Parte II-bis
 
 BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 5 PER CENTO
 
-1) Le prestazioni di cui ai numeri 18), 19), 20), 21) e 27-ter) dell'articolo 10, primo comma, rese in favore dei soggetti indicati nello stesso numero 27-ter) da cooperative sociali e loro consorzi.
+1) Le prestazioni di cui ai numeri 18), 19), 20), 21) e 27-ter) dell'articolo 10, primo comma, rese in favore dei soggetti indicati nello stesso numero 27-ter) da cooperative sociali e loro consorzi;
 
-1-bis) basilico, rosmarino e salvia, freschi, origano a rametti o sgranato, destinati all'alimentazione; piante allo stato vegetativo di basilico, rosmarino e salvia (v. d. ex 12.07)
+1-bis) basilico, rosmarino e salvia, freschi, origano a rametti o sgranato, destinati all'alimentazione; piante allo stato vegetativo di basilico, rosmarino e salvia (v. d. ex 12.07);
+
+1-ter) prestazioni di trasporto urbano di persone effettuate mediante mezzi di trasporto abilitati ad eseguire servizi di trasporto marittimo, lacuale, fluviale e lagunare.
 
 PARTE III
 
@@ -286,7 +288,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 20-bis) tartufi freschi, refrigerati o presentati immersi in acqua salata, solforata o addizionata di altre sostanze atte ad assicurarne temporaneamente la conservazione, ma non specialmente preparati per il consumo immediato;
 
-21) ortaggi e piante mangerecce ... disseccati, disidratati o evaporati macinati o polverizzati, ma non altrimenti preparati; radici di manioca, d'arrow-root e di salep, topinambur, patate dolci ed altre simili radici e tuberi ad alto tenore di amido o d'inulina, anche secchi o tagliati in pezzi; midollo della palma a sago (v.d. ex 07.04 - 07.06);
+21) ortaggi e piante mangerecce disseccati, disidratati o evaporati macinati o polverizzati, ma non altrimenti preparati; radici di manioca, d'arrow-root e di salep, topinambur, patate dolci ed altre simili radici e tuberi ad alto tenore di amido o d'inulina, anche secchi o tagliati in pezzi; midollo della palma a sago (v.d. ex 07.04 - 07.06);
 
 22) uva da vino (v.d. ex 08.04);
 
@@ -386,7 +388,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 69) ortaggi, piante mangerecce e frutta, preparati o conservati nell'aceto o nell'acido acetico, con o senza sale, spezie, mostarda o zuccheri (v.d. 20.01);
 
-70) ortaggi e piante mangerecce ... preparati o conservati senza aceto o acido acetico (v.d. ex 20.02);
+70) ortaggi e piante mangerecce preparati o conservati senza aceto o acido acetico (v.d. ex 20.02);
 
 71) frutta congelate, con aggiunta di zuccheri (v.d. 20.03);
 
@@ -520,7 +522,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 127-octies) NUMERO ABROGATO DALLA L. 15 DICEMBRE 2011, N. 217;
 
-127-novies) prestazioni di trasporto di persone e dei rispettivi bagagli al seguito, escluse quelle esenti a norma dell'articolo 10, numero 14), del presente decreto;
+127-novies) prestazioni di trasporto di persone e dei rispettivi bagagli al seguito, escluse quelle di cui alla tabella A, parte II-bis, numero 1-ter), e quelle esenti a norma dell'articolo 10, numero 14), del presente decreto;
 
 127-decies) francobolli da collezione e collezioni di francobolli;
 
