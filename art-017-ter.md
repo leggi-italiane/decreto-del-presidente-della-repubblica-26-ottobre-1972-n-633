@@ -4,18 +4,22 @@
 
 1-bis. Le disposizioni di cui al comma 1 si applicano anche alle operazioni effettuate nei confronti dei seguenti soggetti:
 
-a) societa' controllate, ai sensi dell'articolo 2359, primo comma, nn. 1) e 2), del codice civile, direttamente dalla Presidenza del Consiglio dei Ministri e dai Ministeri;
+0a) enti pubblici economici nazionali, regionali e locali, comprese le aziende speciali e le aziende pubbliche di servizi alla persona;
 
-b) societa' controllate, ai sensi dell'articolo 2359, primo comma, n. 1), del codice civile, direttamente dalle regioni, province, citta' metropolitane, comuni, unioni di comuni;
+0b) fondazioni partecipate da amministrazioni pubbliche di cui al comma 1 per una percentuale complessiva del fondo di dotazione non inferiore al 70 per cento;
 
-c) societa' controllate direttamente o indirettamente, ai sensi dell'articolo 2359, primo comma, n. 1), del codice civile, dalle societa' di cui alle lettere a) e b), ancorche' queste ultime rientrino fra le societa' di cui alla lettera d) ovvero fra i soggetti di cui all'articolo 1, comma 2, della legge 31 dicembre 2009, n. 196;
+a) societa' controllate, ai sensi dell'articolo 2359, primo comma, n. 2), del codice civile, direttamente dalla Presidenza del Consiglio dei ministri e dai Ministeri;
 
-d) societa' quotate inserite nell'indice FTSE MIB della Borsa italiana; con il decreto del Ministro dell'economia e delle finanze di cui al comma 1 puo' essere individuato un indice alternativo di riferimento per il mercato azionario.
+b) societa' controllate direttamente o indirettamente, ai sensi dell'articolo 2359, primo comma, n. 1), del codice civile, da amministrazioni pubbliche di cui al comma 1 o da enti e societa' di cui alle lettere 0a), 0b), a) e c);
+
+c) societa' partecipate, per una percentuale complessiva del capitale non inferiore al 70 per cento, da amministrazioni pubbliche di cui al comma 1 o da enti e societa' di cui alle lettere 0a), 0b), a) e b);
+
+d) societa' quotate inserite nell'indice FTSE MIB della Borsa italiana identificate agli effetti dell'imposta sul valore aggiunto; con il decreto del Ministro dell'economia e delle finanze di cui al comma 1 puo' essere individuato un indice alternativo di riferimento per il mercato azionario.
 
 1-ter. Le disposizioni del presente articolo si applicano fino al termine di scadenza della misura speciale di deroga rilasciata dal Consiglio dell'Unione europea ai sensi dell'articolo 395 della direttiva 2006/112/CE.
 
 1-quater. A richiesta dei cedenti o prestatori, i cessionari o i committenti di cui ai commi 1 e 1-bis devono rilasciare un documento attestante la loro riconducibilita' a soggetti per i quali si applicano le disposizioni del presente articolo. I cedenti e prestatori in possesso di tale attestazione sono tenuti all'applicazione del regime di cui al presente articolo.
 
-1-quinquies. Le disposizioni di cui al presente articolo non si applicano agli enti pubblici gestori di demanio collettivo, limitatamente alle cessioni di beni e alle prestazioni di servizi afferenti alla gestione dei diritti collettivi di uso civico
+1-quinquies. Le disposizioni di cui al presente articolo non si applicano agli enti pubblici gestori di demanio collettivo, limitatamente alle cessioni di beni e alle prestazioni di servizi afferenti alla gestione dei diritti collettivi di uso civico.
 
 2. COMMA ABROGATO DAL D.L. 24 APRILE 2017, N. 50, CONVERTITO CON MODIFICAZIONI DALLA L. 21 GIUGNO 2017, N. 96.
