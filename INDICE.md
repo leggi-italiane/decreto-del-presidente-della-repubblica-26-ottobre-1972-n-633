@@ -98,7 +98,7 @@
 - [Art. 70-bis. · (Requisiti soggettivi per la costituzione di un gruppo IVA).](art-070-bis.md)
 - [Art. 70-ter. · (Vincolo finanziario, vincolo economico e vincolo organizzativo).](art-070-ter.md)
 - [Art. 70-quater. · (Costituzione del gruppo IVA).](art-070-quater.md)
-- [Art. 70-quinquies. · (Operazioni effettuate dal gruppo IVA e nei confronti di esso).](art-070-quinquies.md)
+- [Art. 70-quinquies. · (Operazioni effettuate dal gruppo IVA e nei confronti di esso)](art-070-quinquies.md)
 - [Art. 70-sexies. · (Eccedenze creditorie antecedenti alla partecipazione al gruppo IVA).](art-070-sexies.md)
 - [Art. 70-septies. · (Adempimenti).](art-070-septies.md)
 - [Art. 70-octies. · (Responsabilita').](art-070-octies.md)
