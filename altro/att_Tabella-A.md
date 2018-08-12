@@ -500,7 +500,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 123-ter) NUMERO SOPPRESSO DAL D.L. 29 NOVEMBRE 2008, N. 185, CONVERTITO CON MODIFICAZIONI DALLA L. 28 GENNAIO 2009, N. 2;
 
-123-quater) servizi di carattere sportivo resi dalle societa' sportive dilettantistiche lucrative riconosciute dal CONI nei confronti di chi pratica l'attivita' sportiva a titolo occasionale o continuativo in impianti gestiti da tali societa'.
+123-quater) NUMERO SOPPRESSO DAL D.L. 12 LUGLIO 2018, N. 87, CONVERTITO CON MODIFICAZIONI DALLA L. 9 AGOSTO 2018, N. 96;
 
 124) NUMERO SOPPRESSO DAL D.L. 30 DICEMBRE 1993, N. 557, CONVERTITO CON MODIFICAZIONI DALLA L. 26 FEBBRAIO 1994, N. 133;
 

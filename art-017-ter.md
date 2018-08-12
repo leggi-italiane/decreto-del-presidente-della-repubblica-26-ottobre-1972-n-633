@@ -22,4 +22,6 @@ d) societa' quotate inserite nell'indice FTSE MIB della Borsa italiana identific
 
 1-quinquies. Le disposizioni di cui al presente articolo non si applicano agli enti pubblici gestori di demanio collettivo, limitatamente alle cessioni di beni e alle prestazioni di servizi afferenti alla gestione dei diritti collettivi di uso civico.
 
+1-sexies. Le disposizioni del presente articolo non si applicano alle prestazioni di servizi rese ai soggetti di cui ai commi 1, 1-bis e 1-quinquies, i cui compensi sono assoggettati a ritenute alla fonte a titolo di imposta sul reddito ovvero a ritenuta a titolo di acconto di cui all'articolo 25 del decreto del Presidente della Repubblica 29 settembre 1973, n. 600.
+
 2. COMMA ABROGATO DAL D.L. 24 APRILE 2017, N. 50, CONVERTITO CON MODIFICAZIONI DALLA L. 21 GIUGNO 2017, N. 96.
