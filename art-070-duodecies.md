@@ -1,4 +1,4 @@
-## Art. 70-duodecies. · (Disposizioni speciali e di attuazione).
+## Art. 70-duodecies. · (Disposizioni speciali e di attuazione)
 
 1. Le modalita' e i termini speciali di emissione, numerazione e registrazione delle fatture nonche' di esecuzione delle liquidazioni e dei versamenti periodici stabiliti dai decreti ministeriali emanati ai sensi degli articoli 22, secondo comma, 73 e 74 si applicano alle operazioni soggette a tali disposizioni effettuate dal gruppo IVA.
 
@@ -10,4 +10,6 @@
 
 5. Con provvedimento del direttore dell'Agenzia delle entrate sono approvati il modello per la presentazione delle dichiarazioni di cui al presente titolo nonche' le modalita' e le specifiche tecniche per la trasmissione telematica delle stesse.
 
-6. Con decreto del Ministro dell'economia e delle finanze sono stabilite le disposizioni necessarie per l'attuazione del presente titolo
+6. Con decreto del Ministro dell'economia e delle finanze sono stabilite le disposizioni necessarie per l'attuazione del presente titolo.
+
+6-bis. In caso di adesione al regime di cui al titolo III del decreto legislativo 5 agosto 2015, n. 128, da parte di uno dei soggetti passivi che abbia esercitato l'opzione di cui all'articolo 70-quater, il predetto regime si estende obbligatoriamente a tutte le societa' partecipanti al gruppo IVA. Tale estensione si verifica anche nel caso in cui l'opzione per il gruppo IVA venga esercitata da un soggetto che abbia gia' aderito al regime. Nelle more del perfezionamento del procedimento di adesione al regime da parte di tutti i partecipanti al gruppo IVA, l'esclusione del regime di cui all'articolo 7, comma 3, del decreto legislativo n. 128 del 2015 non puo' essere dichiarata per cause connesse all'estensione di cui al presente comma.

@@ -1,10 +1,12 @@
-## Art. 70-ter. · (Vincolo finanziario, vincolo economico e vincolo organizzativo).
+## Art. 70-ter. · (Vincolo finanziario, vincolo economico e vincolo organizzativo)
 
 1. Si considera sussistente un vincolo finanziario tra soggetti passivi stabiliti nel territorio dello Stato quando, ai sensi dell'articolo 2359, primo comma, numero 1), del codice civile e almeno dal 1º luglio dell'anno solare precedente:
 
 a) tra detti soggetti esiste, direttamente o indirettamente, un rapporto di controllo;
 
 b) detti soggetti sono controllati, direttamente o indirettamente, dal medesimo soggetto, purche' residente nel territorio dello Stato ovvero in uno Stato con il quale l'Italia ha stipulato un accordo che assicura un effettivo scambio di informazioni.
+
+1-bis. Il vincolo finanziario si considera altresi' sussistente tra i soggetti passivi, stabiliti nel territorio dello Stato, partecipanti ad un Gruppo Bancario di cui all'articolo 37-bis del testo unico di cui al decreto legislativo 1° settembre 1993, n. 385.
 
 2. Si considera sussistente un vincolo economico tra soggetti passivi stabiliti nel territorio dello Stato sulla base dell'esistenza di almeno una delle seguenti forme di cooperazione economica:
 
