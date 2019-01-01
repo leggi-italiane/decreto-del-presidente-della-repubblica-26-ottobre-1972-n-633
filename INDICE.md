@@ -55,6 +55,7 @@
 - [Art. 33.](art-033.md)
 - [Art. 34. · (Regime speciale per i produttori agricoli).](art-034.md)
 - [Art. 34-bis. · (Attivita' agricole connesse)](art-034-bis.md)
+- [Art. 34-ter. · (Regime fiscale per raccoglitori occasionali).](art-034-ter.md)
 - [Art. 35. · Disposizione regolamentare concernente le dichiarazioni di inizio, variazione e cessazione attivita).](art-035.md)
 - [Art. 35-bis. · Eredi del contribuente.](art-035-bis.md)
 - [Art. 35-ter. · Identificazione ai fini I.V.A. ed obblighi contabili del soggetto non residente).](art-035-ter.md)

@@ -36,6 +36,8 @@ d. ex 02.02 - ex 02.03 - ex 02.04 - ex 02.06);
 
 15) ortaggi e piante mangerecce, esclusi i tartufi, freschi, refrigerati o presentati immersi in acqua salata, solforata o addizionata di altre sostanze atte ad assicurarne temporaneamente la conservazione, ma non specialmente preparati per il consumo immediato (v.d. ex 07.01 - ex 07.03);
 
+15-bis) tartufi, nei limiti delle quantita' standard di produzione determinate con decreto del Ministero delle politiche agricole alimentari, forestali e del turismo, emanato di concerto con il Ministero dell'economia e delle finanze.
+
 16) legumi da granella, secchi, sgranati, anche decorticati o spezzati (v.d. 07.05);
 
 17) radici di manioca, d'arrow-root e di salep, topinambur, patate dolci ed altre simili radici e tuberi ad alto tenore di amido o d'inulina, anche secchi o tagliati in pezzi; midollo della palma a sago (v.d. 07.06);
@@ -240,6 +242,8 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 5 PER CENTO
 
 1-ter) prestazioni di trasporto urbano di persone effettuate mediante mezzi di trasporto abilitati ad eseguire servizi di trasporto marittimo, lacuale, fluviale e lagunare.
 
+1-quater) tartufi freschi o refrigerati.
+
 PARTE III
 
 BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
@@ -286,7 +290,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 20) bulbi, tuberi, radici tuberose, zampe e rizomi, allo stato di riposo vegetativo, in vegetazione o fioriti, altre piante e radici vive, comprese le talee e le marze, fiori e boccioli di fiori recisi, per mazzi o per ornamenti, freschi, fogliami, foglie, rami ed altre parti di piante, erbe, muschi e licheni, per mazzi o per ornamenti, freschi (v.d. ex 06.01 - 06.02. ex 06.03 - 06.04);
 
-20-bis) tartufi freschi, refrigerati o presentati immersi in acqua salata, solforata o addizionata di altre sostanze atte ad assicurarne temporaneamente la conservazione, ma non specialmente preparati per il consumo immediato;
+20-bis) tartufi congelati, essiccati o preservati immersi in acqua salata, solforata o addizionata di altre sostanze atte ad assicurare temporaneamente la conservazione, ma non preparati per il consumo immediato;
 
 21) ortaggi e piante mangerecce disseccati, disidratati o evaporati macinati o polverizzati, ma non altrimenti preparati; radici di manioca, d'arrow-root e di salep, topinambur, patate dolci ed altre simili radici e tuberi ad alto tenore di amido o d'inulina, anche secchi o tagliati in pezzi; midollo della palma a sago (v.d. ex 07.04 - 07.06);
 
