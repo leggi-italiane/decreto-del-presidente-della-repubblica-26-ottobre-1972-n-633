@@ -194,7 +194,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 30) apparecchi di ortopedia (comprese le cinture medico-chirurgiche); oggetti ed apparecchi per fratture (docce, stecche e simili); oggetti ed apparecchi di protesi dentaria, oculistica ed altre; apparecchi per facilitare l'audizione ai sordi ed altri apparecchi da tenere in mano, da portare sulla persona o da inserire nell'organismo, per compensare una deficienza o una infermita' (v.d. 90.19);
 
-31) poltrone e veicoli simili per invalidi anche con motore o altro meccanismo di propulsione (v.d. 87.11), intendendosi compresi i servoscala e altri mezzi simili atti al superamento di barriere architettoniche per soggetti con ridotte o impedite capacita' motorie; motoveicoli di cui all'articolo 53, comma 1, lettere b), c) ed f), del decreto legislativo 30 aprile 1992, n. 285, nonche' autoveicoli di cui all'articolo 54, comma 1, lettere a), c) ed f), dello stesso decreto, di cilindrata fino a 2000 centimetri cubici se con motore a benzina, e a 2800 centimetri cubici se con motore diesel, anche prodotti in serie, adattati per la locomozione dei soggetti di cui all'articolo 3 della legge 5 febbraio 1992, n. 104, con ridotte o impedite capacita' motorie permanenti, ceduti ai detti soggetti o ai familiari di cui essi sono fiscalmente a carico, nonche' le prestazioni rese dalle officine per adattare i veicoli, anche non nuovi di fabbrica, compresi i relativi accessori e strumenti necessari per l'adattamento, effettuate nei confronti dei soggetti medesimi; autoveicoli di cui all'articolo 54, comma 1, lettere a), c) ed f), del decreto legislativo 30 aprile 1992, n. 285, di cilindrata fino a 2000 centimetri cubici se con motore a benzina, e a 2800 centimetri cubici se con motore diesel, ceduti a soggetti non vedenti e a soggetti sordomuti, ovvero ai familiari di cui essi sono fiscalmente a carico;
+31) poltrone e veicoli simili per invalidi anche con motore o altro meccanismo di propulsione (v.d. 87.11), intendendosi compresi i servoscala e altri mezzi simili atti al superamento di barriere architettoniche per soggetti con ridotte o impedite capacita' motorie; motoveicoli di cui all'articolo 53, comma 1, lettere b), c) ed f), del decreto legislativo 30 aprile 1992, n. 285, nonche' autoveicoli di cui all'articolo 54, comma 1, lettere a), c) ed f), dello stesso decreto, di cilindrata fino a 2.000 centimetri cubici se con motore a benzina o ibrido, a 2.800 centimetri cubici se con motore diesel o ibrido, e di potenza non superiore a 150 kW se con motore elettrico, anche prodotti in serie, adattati per la locomozione dei soggetti di cui all'articolo 3 della legge 5 febbraio 1992, n. 104, con ridotte o impedite capacita' motorie permanenti, ceduti ai detti soggetti o ai familiari di cui essi sono fiscalmente a carico, nonche' le prestazioni rese dalle officine per adattare i veicoli, anche non nuovi di fabbrica, compresi i relativi accessori e strumenti necessari per l'adattamento, effettuate nei confronti dei soggetti medesimi; autoveicoli di cui all'articolo 54, comma 1, lettere a), c) ed f), del decreto legislativo 30 aprile 1992, n. 285, di cilindrata fino a 2.000 centimetri cubici se con motore a benzina o ibrido, a 2.800 centimetri cubici se con motore diesel o ibrido, e di potenza non superiore a 150 kW se con motore elettrico, ceduti a soggetti non vedenti e a soggetti sordomuti, ovvero ai familiari di cui essi sono fiscalmente a carico;
 
 32) gas per uso terapeutico; reni artificiali;
 
@@ -244,7 +244,9 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 5 PER CENTO
 
 1-quater) tartufi freschi o refrigerati.
 
-PARTE III
+1-quinquies) prodotti per la protezione dell'igiene femminile compostabili secondo la norma UNI EN 13432:2002 o lavabili; coppette mestruali.
+
+PARTE III (194)
 
 BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
