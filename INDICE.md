@@ -15,7 +15,7 @@
 - [Art. 7. · (Territorialita' dell'imposta - Definizioni).](art-007.md)
 - [Art. 7-bis. · (Territorialita' - Cessioni di beni).](art-007-bis.md)
 - [Art. 7-ter. · (Territorialita' - Prestazioni di servizi).](art-007-ter.md)
-- [art. 7-quater](art-007-quater.md)
+- [Art. 7-quater. · Territorialita' - Disposizioni relative a particolari prestazioni di servizi).](art-007-quater.md)
 - [art. 7-quinquies](art-007-quinquies.md)
 - [art. 7-sexies](art-007-sexies.md)
 - [art. 7-septies](art-007-septies.md)
