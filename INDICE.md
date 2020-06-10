@@ -19,6 +19,7 @@
 - [art. 7-quinquies](art-007-quinquies.md)
 - [art. 7-sexies](art-007-sexies.md)
 - [art. 7-septies](art-007-septies.md)
+- [art. 7-octies](art-007-octies.md)
 - [Art. 8. · Cessioni all'esportazione.](art-008.md)
 - [Art. 8-bis. · Operazioni assimilate alle cessioni alla esportazione.](art-008-bis.md)
 - [Art. 9. · Servizi internazionali o connessi agli scambi internazionali](art-009.md)

@@ -2,9 +2,9 @@
 
 (Regime speciale per i servizi di telecomunicazione, di teleradiodiffusione ed elettronici resi da soggetti non UE ).
 
-1. I soggetti passivi domiciliati o residenti fuori dell'Unione europea, non stabiliti ne' identificati in alcuno Stato membro dell'Unione, possono identificarsi in Italia, con le modalita' previste dal presente articolo, per l'assolvimento degli obblighi in materia di imposta sul valore aggiunto relativamente ai servizi di telecomunicazione, di teleradiodiffusione o elettronici resi a committenti non soggetti passivi d'imposta domiciliati o residenti nell'Unione europea. A tal fine presentano apposita richiesta all'ufficio competente dell'Agenzia delle entrate, il quale comunica al soggetto richiedente il numero di identificazione attribuito.
+1. I soggetti passivi domiciliati o residenti fuori dell'Unione europea, non stabiliti ... in alcuno Stato membro dell'Unione, possono identificarsi in Italia, con le modalita' previste dal presente articolo, per l'assolvimento degli obblighi in materia di imposta sul valore aggiunto relativamente ai servizi di telecomunicazione, di teleradiodiffusione o elettronici resi a committenti non soggetti passivi d'imposta domiciliati o residenti nell'Unione europea. A tal fine presentano apposita richiesta all'ufficio competente dell'Agenzia delle entrate, il quale comunica al soggetto richiedente il numero di identificazione attribuito.
 
-2. I soggetti che si avvalgono del regime previsto dal presente articolo sono dispensati dagli obblighi di cui al titolo II.
+2. I soggetti che si avvalgono del regime previsto dal presente articolo sono dispensati dagli obblighi di cui al titolo II. Per le prestazioni di servizi di telecomunicazione, di teleradiodiffusione ed elettronici rese nei confronti di committenti domiciliati o residenti nel territorio dello Stato, non operanti in regime di impresa, arti e professioni, si applicano le disposizioni previste dall'articolo 22.
 
 3. La richiesta di cui al comma 1 contiene almeno le seguenti indicazioni:
 
@@ -14,7 +14,7 @@ b) indirizzo postale, indirizzi elettronici, inclusi i siti web;
 
 c) numero di codice fiscale attribuito dallo Stato di residenza o domicilio, se previsto;
 
-d) dichiarazione sulla mancata identificazione ai fini dell'imposta sul valore aggiunto all'interno dell'Unione europea.
+d) dichiarazione di non essere stabiliti ai fini dell'imposta sul valore aggiunto all'interno dell'Unione europea.
 
 4. In caso di variazione dei dati presentati, i soggetti di cui al comma 1 ne danno comunicazione all'Agenzia delle entrate. Gli stessi soggetti presentano un'analoga comunicazione se non intendono piu' fornire servizi di telecomunicazione, di teleradiodiffusione ed elettronici o non soddisfano piu' i requisiti per avvalersi del regime speciale previsto dal presente articolo.
 

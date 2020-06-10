@@ -13,3 +13,7 @@ d) le prestazioni di lavorazione, nonche' le perizie, relative a beni mobili mat
 e) le prestazioni di servizi di locazione, anche finanziaria, noleggio e simili, non a breve termine, di mezzi di trasporto diversi dalle imbarcazioni da diporto, quando il committente e' domiciliato nel territorio dello Stato o ivi residente senza domicilio all'estero e sempre che siano utilizzate nel territorio della Comunita'. Le medesime prestazioni se rese ad un soggetto domiciliato e residente al di fuori del territorio della Comunita' si considerano effettuate nel territorio dello Stato quando sono ivi utilizzate;
 
 e-bis) le prestazioni di cui alla lettera e) relative ad imbarcazioni da diporto, sempre che l'imbarcazione sia effettivamente messa a disposizione nel territorio dello Stato e la prestazione sia resa da soggetti passivi ivi stabiliti e sia utilizzata nel territorio della Comunita'. Le medesime prestazioni, se l'imbarcazione da diporto e' messa a disposizione in uno Stato estero fuori della Comunita' ed il prestatore e' stabilito in quello stesso Stato, si considerano effettuate nel territorio dello Stato quando sono ivi utilizzate. Alle medesime prestazioni, quando l'imbarcazione da diporto e' messa a disposizione in uno Stato diverso da quello di stabilimento del prestatore, si applica la lettera e);
+
+f) LETTERA SOPPRESSA DAL D.LGS. 1 GIUGNO 2020, N. 45;
+
+g) LETTERA SOPPRESSA DAL D.LGS. 1 GIUGNO 2020, N. 45.
