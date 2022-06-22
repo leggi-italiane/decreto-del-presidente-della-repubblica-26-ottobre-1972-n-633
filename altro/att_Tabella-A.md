@@ -498,7 +498,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 119) contratti di scrittura connessi con gli spettacoli di cui al numero 123), nonche' le relative prestazioni, rese da intermediari;
 
-120) prestazioni rese ai clienti alloggiati nelle strutture ricettive di cui all'articolo 6 della legge 17 maggio 1983, n. 217, e successive modificazioni nonche' prestazioni di maggiore comfort alberghiere rese a persone ricoverate in istituti sanitari;
+120) prestazioni rese ai clienti alloggiati nelle strutture ricettive di cui all'articolo 6 della legge 17 maggio 1983, n. 217; prestazioni di ricovero e cura, comprese le prestazioni di maggiore comfort alberghiero, diverse da quelle esenti ai sensi dell'articolo 10, primo comma, numero 18) e numero 19); prestazioni di alloggio rese agli accompagnatori delle persone ricoverate dai soggetti di cui all'articolo 10, primo comma, numero 19), e da case di cura non convenzionate; prestazioni di maggiore comfort alberghiero rese a persone ricoverate presso i soggetti di cui all'articolo 10, primo comma, numero 19);
 
 121) somministrazioni di alimenti e bevande, effettuate anche mediante distributori automatici; prestazioni di servizi dipendenti da contratti di appalto aventi ad oggetto forniture o somministrazioni di alimenti e bevande;
 
