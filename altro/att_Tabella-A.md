@@ -244,11 +244,11 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 5 PER CENTO
 
 1-ter.1. Ventilatori polmonari per terapia intensiva e subintensiva; monitor multiparametrico anche da trasporto; pompe infusionali per farmaci e pompe peristaltiche per nutrizione enterale; tubi endotracheali; caschi per ventilazione a pressione positiva continua; maschere per la ventilazione non invasiva; sistemi di aspirazione; umidificatori; laringoscopi; strumentazione per accesso vascolare; aspiratore elettrico; centrale di monitoraggio per terapia intensiva; ecotomografo portatile; elettrocardiografo; tomografo computerizzato; mascherine chirurgiche; mascherine Ffp2 e Ffp3; articoli di abbigliamento protettivo per finalita' sanitarie quali guanti in lattice, in vinile e in nitrile, visiere e occhiali protettivi, tute di protezione, calzari e soprascarpe, cuffie copricapo, camici impermeabili, camici chirurgici; termometri; detergenti disinfettanti per mani; dispenser a muro per disinfettanti; soluzione idroalcolica in litri; perossido al 3 per cento in litri; carrelli per emergenza; estrattori RNA; strumentazione per diagnostica per COVID-19; tamponi per analisi cliniche; provette sterili; attrezzature per la realizzazione di ospedali da campo;
 
-1-quater) tartufi freschi o refrigerati.
+1-quater) tartufi freschi o refrigerati;
 
-1-quinquies) prodotti assorbenti e tamponi per la protezione dell'igiene femminile ; coppette mestruali.
+1-quinquies) NUMERO ABROGATO DALLA L. 30 DICEMBRE 2023, N. 213;
 
-1-sexies) latte in polvere o liquido per l'alimentazione dei lattanti o dei bambini nella prima infanzia, condizionato per la vendita al minuto; preparazioni alimentari di farine, semole, semolini, amidi, fecole o estratti di malto per l'alimentazione dei lattanti o dei bambini, condizionate per la vendita al minuto (codice NC1901 10 00); pannolini per bambini; seggiolini per bambini da installare negli autoveicoli.
+1-sexies) NUMERO ABROGATO DALLA L. 30 DICEMBRE 2023, N. 213.
 
 PARTE III (194)
 
@@ -388,7 +388,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 64) cioccolato ed altre preparazioni alimentari contenenti cacao in confezioni non di pregio, quali carta, cartone, plastica, banda stagnata, alluminio o vetro comune (v.d. 18.06);
 
-65) estratti di malto; preparazioni per l'alimentazione dei fanciulli, diversi dai prodotti per l'alimentazione dei lattanti e dei bambini nella prima infanzia indicati al numero 1-sexies) della parte II-bis della presente tabella, per usi dietetici o di cucina, a base di farine, semolini, amidi, fecole o estratti di malto, anche addizionate di cacao in misura inferiore al 50 per cento in peso (v.d. 19.02);
+65) latte in polvere o liquido per l'alimentazione dei lattanti o dei bambini nella prima infanzia, condizionato per la vendita al minuto; estratti di malto; preparazioni per l'alimentazione dei fanciulli, per usi dietetici o di cucina, a base di farine, semolini, amidi, fecole o estratti di malto, anche addizionate di cacao in misura inferiore al 50 per cento in peso (v.d. ex 19.02) ;
 
 66) tapioca, compresa quella di fecola di patate (v.d. 19.04);
 
@@ -454,7 +454,9 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 97) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
-98) legna da ardere in tondelli, ceppi, ramaglie o fascine; cascami di legno, compresa la segatura, esclusi i pellet (v.d. 44.01); (221) 99) NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202;
+98) legna da ardere in tondelli, ceppi, ramaglie o fascine; cascami di legno, compresa la segatura, esclusi i pellet (v.d. 44.01);
+
+99) NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202;
 
 100) NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202;
 
@@ -485,6 +487,10 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 113) prodotti di origine minerale e chimico-industriale ed additivi per la nutrizione degli animali;
 
 114) medicinali pronti per l'uso umano o veterinario, compresi i prodotti omeopatici; sostanze farmaceutiche ed articoli di medicazione di cui le farmacie devono obbligatoriamente essere dotate secondo la farmacopea ufficiale;
+
+114.1) prodotti assorbenti e tamponi destinati alla protezione dell'igiene femminile; coppette mestruali;
+
+114.2) pannolini per bambini;
 
 114-bis) (NUMERO ABROGATO DALLA L. 29 DICEMBRE 2022, N. 197);
 
