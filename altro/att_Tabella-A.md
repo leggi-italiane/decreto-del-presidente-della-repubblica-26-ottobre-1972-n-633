@@ -250,6 +250,10 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 5 PER CENTO
 
 1-sexies) NUMERO ABROGATO DALLA L. 30 DICEMBRE 2023, N. 213.
 
+1-septies) erogazione di corsi di attivita' sportiva invernale, come individuata dalle Federazioni di sport invernali riconosciute dal Comitato Olimpico Nazionale Italiano, impartiti, anche in forma organizzata, da iscritti in appositi albi regionali o nazionali, nella misura in cui tali corsi non siano esenti dall'imposta sul valore aggiunto.
+
+1-octies) cavalli vivi destinati a finalita' diverse da quelle alimentari per cessioni che avvengono entro diciotto mesi dalla nascita.
+
 PARTE III (194)
 
 BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
@@ -388,7 +392,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 64) cioccolato ed altre preparazioni alimentari contenenti cacao in confezioni non di pregio, quali carta, cartone, plastica, banda stagnata, alluminio o vetro comune (v.d. 18.06);
 
-65) latte in polvere o liquido per l'alimentazione dei lattanti o dei bambini nella prima infanzia, condizionato per la vendita al minuto; estratti di malto; preparazioni per l'alimentazione dei fanciulli, per usi dietetici o di cucina, a base di farine, semolini, amidi, fecole o estratti di malto, anche addizionate di cacao in misura inferiore al 50 per cento in peso (v.d. ex 19.02) ;
+65) latte in polvere o liquido per l'alimentazione dei lattanti o dei bambini nella prima infanzia, condizionato per la vendita al minuto; estratti di malto; preparazioni per l'alimentazione dei fanciulli, per usi dietetici o di cucina, a base di farine, semolini, amidi, fecole o estratti di malto, anche addizionate di cacao in misura inferiore al 50 per cento in peso (v.d. ex 19.02);
 
 66) tapioca, compresa quella di fecola di patate (v.d. 19.04);
 
