@@ -252,7 +252,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 5 PER CENTO
 
 1-septies) erogazione di corsi di attivita' sportiva invernale, come individuata dalle Federazioni di sport invernali riconosciute dal Comitato Olimpico Nazionale Italiano, impartiti, anche in forma organizzata, da iscritti in appositi albi regionali o nazionali, nella misura in cui tali corsi non siano esenti dall'imposta sul valore aggiunto.
 
-1-octies) cavalli vivi destinati a finalita' diverse da quelle alimentari per cessioni che avvengono entro diciotto mesi dalla nascita.
+1-octies) cavalli vivi destinati a finalita' diverse da quelle alimentari per cessioni che avvengono entro il 31 dicembre dell'anno successivo a quello della nascita.
 
 PARTE III (194)
 
