@@ -254,6 +254,8 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 5 PER CENTO
 
 1-octies) cavalli vivi destinati a finalita' diverse da quelle alimentari per cessioni che avvengono entro il 31 dicembre dell'anno successivo a quello della nascita.
 
+1-novies) oggetti d'arte, di antiquariato, da collezione di cui alle lettere a), b) e c) della tabella allegata al decreto-legge 23 febbraio 1995, n. 41, convertito, con modificazioni, dalla legge 22 marzo 1995, n. 85, a condizione che non si applichi il regime speciale per i rivenditori di beni usati, di oggetti d'arte, di antiquariato o da collezione di cui al citato decreto-legge n. 41 del 1995.
+
 PARTE III (194)
 
 BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
@@ -558,7 +560,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 127-sexiesdecies) prestazioni di gestione, stoccaggio e deposito temporaneo, esclusi il conferimento in discarica e l'incenerimento senza recupero efficiente di energia, come definite dall'articolo 183, comma 1, lettere n), aa), bb), del decreto legislativo 3 aprile 2006, n. 152, di rifiuti urbani e di rifiuti speciali di cui all'articolo 184, commi 2 e 3, lettera g), del medesimo decreto legislativo, nonche' prestazioni di gestione di impianti di fognatura e depurazione;
 
-127-septiesdecies) oggetti d'arte, di antiquariato, da collezione, importati; oggetti d'arte di cui alla lettera a) della tabella allegata al decreto-legge 23 febbraio 1995, n. 41, convertito, con modificazioni, dalla legge 22 marzo 1995, n. 85, ceduti dagli autori, dai loro eredi o legatari.
+127-septiesdecies) NUMERO ABROGATO DAL D.L. 30 GIUGNO 2025, N. 95.
 
 127-duodevicies) locazioni di fabbricati abitativi effettuate dalle imprese costruttrici degli stessi o dalle imprese che vi hanno eseguito gli interventi di cui all'articolo 3, comma 1, lettere c), d) ed f), del Testo Unico dell'edilizia di cui al decreto del Presidente della Repubblica 6 giugno 2001, n. 380, e locazioni di fabbricati abitativi destinati ad alloggi sociali come definiti dal decreto del Ministro delle infrastrutture 22 aprile 2008, pubblicato nella Gazzetta Ufficiale n. 146 del 24 giugno 2008;
 
