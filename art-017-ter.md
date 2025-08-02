@@ -14,7 +14,7 @@ b) societa' controllate direttamente o indirettamente, ai sensi dell'articolo 23
 
 c) societa' partecipate, per una percentuale complessiva del capitale non inferiore al 70 per cento, da amministrazioni pubbliche di cui al comma 1 o da enti e societa' di cui alle lettere 0a), 0b), a) e b);
 
-d) LETTERA ABROGATA DAL D.L. 17 GIUGNO 2025, N. 84, CONVERTITO CON MODIFICAZIONI DALLA L. 30 LUGLIO 2025, N. 108.
+d) LETTERA SOPPRESSA DAL D.L. 17 GIUGNO 2025, N. 84.
 
 1-ter. Le disposizioni del presente articolo si applicano fino al termine di scadenza della misura speciale di deroga rilasciata dal Consiglio dell'Unione europea ai sensi dell'articolo 395 della direttiva 2006/112/CE.
 
