@@ -226,8 +226,6 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 (\*) NOTA SOPPRESSA DAL D.L. 22 MAGGIO 1993, N. 155, CONVERTITO CON MODIFICAZIONI DALLA L. 19 LUGLIO 1993, N. 243.
 
-(\*) NOTA SOPPRESSA DAL D.L. 22 MAGGIO 1993, N. 155, CONVERTITO CON MODIFICAZIONI DALLA L. 19 LUGLIO 1993, N. 243.
-
 (\*\*) L'imposta con l'aliquota ridotta si applica esclusivamente per i canoni di abbonamento alle radiodiffusioni circolari e sulla base imponibile costituita dalla quota spettante, ai sensi delle vigenti disposizioni, all'ente concessionario del servizio; si applicano le disposizioni di cui agli articoli 22 e 24.
 
 I canoni di abbonamento sono riscossi dall'ente concessionario, o per suo conto, ferme restando, per quanto concerne le sanzioni e la riscossione coattiva, le disposizioni degli articoli 19 e seguenti del regio decreto-legge 21 febbraio 1938, n. 246, convertito nella legge 4 giugno 1938, n. 880, e successive modi Reazioni.
@@ -236,7 +234,7 @@ Parte II-bis
 
 BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 5 PER CENTO
 
-1) Le prestazioni di cui ai numeri 18), 19), 20), 21) e 27-ter) dell'articolo 10, primo comma, rese in favore dei soggetti indicati nello stesso numero 27-ter) da cooperative sociali e loro consorzi;
+1) Le prestazioni di cui ai numeri 18), 19), 20), 21) e 27-ter) dell'articolo 10, primo comma, rese in favore dei soggetti indicati nello stesso numero 27-ter) da cooperative sociali e loro consorzi e dalle imprese sociali costituite nelle forme di cui al libro V, titolo V, del codice civile;
 
 1-bis) basilico, rosmarino e salvia, freschi, origano a rametti o sgranato, destinati all'alimentazione; piante allo stato vegetativo di basilico, rosmarino e salvia (v. d. ex 12.07);
 

@@ -1,12 +1,14 @@
-## Art. 40-bis. · (Definizioni).
+## Art. 40-bis. · (Definizioni)
 
 1. Ai fini del presente titolo si applicano le definizioni seguenti:
 
-a) "prestatore di servizi di pagamento": una delle categorie di prestatori di servizi di pagamento di cui all'articolo 1, comma 1, lettera g), del decreto legislativo 27 gennaio 2010, n. 11;
+a) "prestatore di servizi di pagamento": una delle categorie di prestatori di servizi di pagamento di cui all'articolo 1, comma 1, lettera g), del decreto legislativo 27 gennaio 2010, n. 11 , escluse la Banca centrale europea e le banche centrali nazionali anche quando non agiscono in veste di autorita' monetarie, altre autorita' pubbliche, le pubbliche amministrazioni statali, regionali o locali anche quando non agiscono in veste di autorita' pubbliche.
 
-b) "servizio di pagamento": una delle attivita' commerciali di cui all'articolo 1, comma 1, lettera b), del decreto legislativo 27 gennaio 2010, n. 11;
+Sono considerati prestatori di servizi di pagamento, altresi', i soggetti indicati all'articolo 114-sexiesdecies del decreto legislativo 1° settembre 1993 n. 385;
 
-c) "operazione di pagamento": l'attivita', posta in essere dal pagatore o dal beneficiario, di versare, trasferire o prelevare fondi, indipendentemente da eventuali obblighi sottostanti tra pagatore e beneficiario, di cui all'articolo 1, comma 1, lettera c), del decreto legislativo 27 gennaio 2010, n. 11;
+b) servizio di pagamento: una delle attivita' commerciali di cui all'articolo 1, comma 2, lettera h-septies.1), numeri 3), 4), 5) e 6), del decreto legislativo del 1° settembre 1993 n. 385;
+
+c) operazione di pagamento: l'attivita', fatte salve le esclusioni di cui all'articolo 2, comma 2, del decreto legislativo 27 gennaio 2010, n. 11, posta in essere dal pagatore o dal beneficiario, di versare, trasferire o prelevare fondi, indipendentemente da eventuali obblighi sottostanti tra pagatore e beneficiario, di cui all'articolo 1, comma 1, lettera c), del citato decreto legislativo n. 11 del 2010, o una rimessa di denaro come definita dall'articolo 1, comma 1, lettera n), del suddetto decreto legislativo n. 11 del 2010;
 
 d) "pagatore": il soggetto titolare di un conto di pagamento a valere sul quale viene impartito un ordine di pagamento ovvero, in mancanza di un conto di pagamento, il soggetto che impartisce un ordine di pagamento, di cui all'articolo 1, comma 1, lettera e), del decreto legislativo 27 gennaio 2010, n. 11;
 
