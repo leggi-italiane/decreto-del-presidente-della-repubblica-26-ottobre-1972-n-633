@@ -86,6 +86,7 @@
 - [Art. 53. · Presunzioni di cessione e di acquisto](art-053.md)
 - [Art. 54. · Rettifica delle dichiarazioni](art-054.md)
 - [Art. 54-bis. · (Liquidazione dell'imposta dovuta in base alle dichiarazioni)](art-054-bis.md)
+- [Art. 54-bis.1. · (Liquidazione IVA nel caso di dichiarazioni omesse)](art-054-bis.1.md)
 - [Art. 54-ter. · Controlli automatizzati sui soggetti identificati in Italia).](art-054-ter.md)
 - [Art. 54-quater.](art-054-quater.md)
 - [Art. 54-quinquies. · Accertamento dell'imposta dovuta dai soggetti di cui agli articoli da 74-quinquies a 74-septies](art-054-quinquies.md)
