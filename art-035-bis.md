@@ -1,5 +1,0 @@
-## Art. 35-bis. · Eredi del contribuente.
-
-Gli obblighi derivanti, a norma del presente decreto, dalle operazioni effettuate dal contribuente deceduto possono essere adempiuti dagli eredi, ancorche' i relativi termini siano scaduti non oltre quattro mesi prima della data della morte del contribuente, entro i sei mesi da tale data.
-
-Resta ferma la disciplina stabilita dal presente decreto per le operazioni effettuate, anche ai fini della liquidazione dell'azienda, dagli eredi dell'imprenditore.
